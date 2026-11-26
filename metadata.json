@@ -1,0 +1,11 @@
+{
+  "name": "MINION MIRROR V2",
+  "description": "Your face. Their reaction. Real-time facial expression detection matched to the funniest Minion character memes.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

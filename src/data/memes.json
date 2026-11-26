@@ -1,0 +1,4897 @@
+[
+  {
+    "id": "mm-001",
+    "character": "Bob",
+    "movie": "Minions (2015)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Happy",
+    "secondaryExpression": "Smiling",
+    "compoundTags": [
+      "Happy + surprised",
+      "Affectionate + happy"
+    ],
+    "imageRef": "minion://bob/bob-happy",
+    "imageUrl": "/memes/bob-happy.webp",
+    "assetType": "movie-still",
+    "caption": "When the group chat confirms pizza AND free dessert.",
+    "alternativeCaptions": [
+      "Pure serotonin in denim overalls.",
+      "Finding one bonus fry at the bottom of the bag."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "joy",
+      "prop": "bananas_rain",
+      "backdrop": "banana_confetti",
+      "speechBubble": "BANANA!!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-002",
+    "character": "Dave",
+    "movie": "Despicable Me 4 (2024)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Laughing",
+    "secondaryExpression": "Playful",
+    "compoundTags": [
+      "Happy + surprised",
+      "Excited + mischievous"
+    ],
+    "imageRef": "minion://dave/hd-laughing-5",
+    "imageUrl": "/memes/hd-laughing-5.webp",
+    "assetType": "movie-still",
+    "caption": "When the whole AVL squad cracks up at the exact wrong moment.",
+    "alternativeCaptions": [
+      "Trying to keep a straight face in a serious meeting.",
+      "Zero chill, 100% chaos energy."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 4 (2024) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "laughing",
+      "prop": "sparkles",
+      "backdrop": "denim_blue",
+      "speechBubble": "BWAHAHA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-003",
+    "character": "Otto",
+    "movie": "Minions: The Rise of Gru (2022)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Happy",
+      "Mischievous"
+    ],
+    "specificExpression": "Playful",
+    "secondaryExpression": "Mischievous",
+    "compoundTags": [
+      "Excited + mischievous",
+      "Proud + playful"
+    ],
+    "imageRef": "minion://otto/hd-popcorn",
+    "imageUrl": "/memes/hd-popcorn.webp",
+    "assetType": "movie-still",
+    "caption": "Watching the group chat drama unfold with extra-butter popcorn.",
+    "alternativeCaptions": [
+      "Sitting front row for chaos I did not start.",
+      "Snack secured. Drama loading."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions: The Rise of Gru (2022) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "winking",
+      "prop": "popcorn",
+      "backdrop": "sunburst_yellow",
+      "speechBubble": "HEHE!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-004",
+    "character": "Bob",
+    "movie": "Minions (2015)",
+    "category": "Other",
+    "vaultTags": [
+      "Happy",
+      "Mischievous"
+    ],
+    "specificExpression": "Proud",
+    "secondaryExpression": "Smiling",
+    "compoundTags": [
+      "Proud + playful"
+    ],
+    "imageRef": "minion://bob/hd-minions-06",
+    "imageUrl": "/memes/hd-minions-06.webp",
+    "assetType": "movie-still",
+    "caption": "Me stepping into Friday after finishing one task all week.",
+    "alternativeCaptions": [
+      "All hail the supreme ruler of snacks.",
+      "No thoughts, just royal vibes."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "proud",
+      "prop": "crown",
+      "backdrop": "sunburst_yellow",
+      "speechBubble": "KING BOB!",
+      "goggleTint": "starry"
+    }
+  },
+  {
+    "id": "mm-005",
+    "character": "Kevin",
+    "movie": "Minions: The Rise of Gru (2022)",
+    "category": "Other",
+    "vaultTags": [
+      "Confused"
+    ],
+    "specificExpression": "Concentrating",
+    "secondaryExpression": "Determined",
+    "compoundTags": [
+      "Suspicious + skeptical"
+    ],
+    "imageRef": "minion://kevin/hd-kevin-acupuncture",
+    "imageUrl": "/memes/hd-kevin-acupuncture.webp",
+    "assetType": "movie-still",
+    "caption": "My last two brain cells balancing responsibility and chaos.",
+    "alternativeCaptions": [
+      "Trying not to sneeze during a quiet presentation.",
+      "Peak martial-arts concentration face."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions: The Rise of Gru (2022) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "determined",
+      "prop": "sparkles",
+      "backdrop": "chaos_orange",
+      "speechBubble": "FOCUS!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-006",
+    "character": "Otto",
+    "movie": "Minions: The Rise of Gru (2022)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Happy",
+    "secondaryExpression": "Smiling",
+    "compoundTags": [
+      "Happy + surprised",
+      "Affectionate + happy"
+    ],
+    "imageRef": "minion://otto/hd-kungfu",
+    "imageUrl": "/memes/hd-kungfu.webp",
+    "assetType": "movie-still",
+    "caption": "Hugging my iced coffee like Master Chow is watching.",
+    "alternativeCaptions": [
+      "Finally mastering a skill on the 47th try.",
+      "Pure enthusiasm, questionable technique."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions: The Rise of Gru (2022) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "joy",
+      "prop": "sparkles",
+      "backdrop": "chaos_orange",
+      "speechBubble": "YAY!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-007",
+    "character": "Otto",
+    "movie": "Minions: The Rise of Gru (2022)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Happy",
+      "Mischievous"
+    ],
+    "specificExpression": "Extremely excited",
+    "secondaryExpression": "Surprised",
+    "compoundTags": [
+      "Happy + surprised",
+      "Excited + mischievous"
+    ],
+    "imageRef": "minion://otto/otto-kungfu",
+    "imageUrl": "/memes/otto-kungfu.webp",
+    "assetType": "movie-still",
+    "caption": "Screaming in excitement when the food order arrives early.",
+    "alternativeCaptions": [
+      "Braces out, popcorn up, volume at 11.",
+      "Zero indoor voice detected."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions: The Rise of Gru (2022) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "joy",
+      "prop": "popcorn",
+      "backdrop": "sunburst_yellow",
+      "speechBubble": "WOOHOO!",
+      "goggleTint": "starry"
+    }
+  },
+  {
+    "id": "mm-008",
+    "character": "Mel",
+    "movie": "Despicable Me 4 (2024)",
+    "category": "Other",
+    "vaultTags": [
+      "Angry",
+      "Mischievous"
+    ],
+    "specificExpression": "Determined",
+    "secondaryExpression": "Concentrating",
+    "compoundTags": [
+      "Proud + playful"
+    ],
+    "imageRef": "minion://mel/hd-mel-mega",
+    "imageUrl": "/memes/hd-mel-mega.webp",
+    "assetType": "movie-still",
+    "caption": "Locked in on finishing a 2-week deadline in two hours.",
+    "alternativeCaptions": [
+      "Mega Minion focus engaged.",
+      "Nothing can stop me now except maybe a nap."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 4 (2024) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "determined",
+      "prop": "fire",
+      "backdrop": "alert_red",
+      "speechBubble": "LASER ON!",
+      "goggleTint": "intense"
+    }
+  },
+  {
+    "id": "mm-009",
+    "character": "Carl",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Anger",
+    "vaultTags": [
+      "Angry"
+    ],
+    "specificExpression": "Angry",
+    "secondaryExpression": "Frustrated",
+    "compoundTags": [
+      "Angry + disappointed",
+      "Jealous + annoyed"
+    ],
+    "imageRef": "minion://carl/hd-purple-minion",
+    "imageUrl": "/memes/hd-purple-minion.webp",
+    "assetType": "movie-still",
+    "caption": "Me before my morning coffee touches my soul.",
+    "alternativeCaptions": [
+      "Who ate the leftovers I put my name on?",
+      "Wild purple chaos mode activated."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "furious",
+      "prop": "fire",
+      "backdrop": "monster_purple",
+      "speechBubble": "GRRR!!",
+      "goggleTint": "intense"
+    }
+  },
+  {
+    "id": "mm-010",
+    "character": "Stuart",
+    "movie": "Despicable Me 3 (2017)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Laughing",
+    "secondaryExpression": "Playful",
+    "compoundTags": [
+      "Happy + surprised",
+      "Excited + mischievous"
+    ],
+    "imageRef": "minion://stuart/hd-minions-laughing",
+    "imageUrl": "/memes/hd-minions-laughing.webp",
+    "assetType": "movie-still",
+    "caption": "When you and your bestie drop a banger meme at 2 AM.",
+    "alternativeCaptions": [
+      "Binoculars locked on nonsense.",
+      "Laughing at our own jokes louder than the DJ."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 3 (2017) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "laughing",
+      "prop": "guitar",
+      "backdrop": "sunburst_yellow",
+      "speechBubble": "AHAHA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-011",
+    "character": "Mel",
+    "movie": "Despicable Me 3 (2017)",
+    "category": "Other",
+    "vaultTags": [
+      "Angry",
+      "Mischievous"
+    ],
+    "specificExpression": "Determined",
+    "secondaryExpression": "Concentrating",
+    "compoundTags": [
+      "Proud + playful"
+    ],
+    "imageRef": "minion://mel/hd-dm3-prison-1",
+    "imageUrl": "/memes/hd-dm3-prison-1.webp",
+    "assetType": "movie-still",
+    "caption": "Walking into Monday morning with the whole squad in sync.",
+    "alternativeCaptions": [
+      "Prison yard energy at the coffee bar.",
+      "Team leader reporting for chaos."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 3 (2017) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "determined",
+      "prop": "megaphone",
+      "backdrop": "midnight_slate",
+      "speechBubble": "MARCH!",
+      "goggleTint": "intense"
+    }
+  },
+  {
+    "id": "mm-012",
+    "character": "Tim",
+    "movie": "Despicable Me 3 (2017)",
+    "category": "Boredom & Tiredness",
+    "vaultTags": [
+      "Sleepy",
+      "Suspicious"
+    ],
+    "specificExpression": "Unimpressed",
+    "secondaryExpression": "Sarcastic",
+    "compoundTags": [
+      "Sleepy + bored",
+      "Suspicious + skeptical"
+    ],
+    "imageRef": "minion://tim/hd-dm3-prison-2",
+    "imageUrl": "/memes/hd-dm3-prison-2.webp",
+    "assetType": "movie-still",
+    "caption": "Lookin back at the person who said \"quick 5-minute sync\".",
+    "alternativeCaptions": [
+      "Zero patience remaining in the tank.",
+      "Not today, not tomorrow."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 3 (2017) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "bored",
+      "prop": "none",
+      "backdrop": "midnight_slate",
+      "speechBubble": "NOPE.",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-013",
+    "character": "Jerry",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Happy",
+      "Mischievous"
+    ],
+    "specificExpression": "Playful",
+    "secondaryExpression": "Mischievous",
+    "compoundTags": [
+      "Excited + mischievous",
+      "Proud + playful"
+    ],
+    "imageRef": "minion://jerry/hd-banana-song",
+    "imageUrl": "/memes/hd-banana-song.webp",
+    "assetType": "movie-still",
+    "caption": "Singing the chorus loudly while everyone else forgets the lyrics.",
+    "alternativeCaptions": [
+      "Bored harmony meets chaotic solo.",
+      "One brain cell singing banana-na-na."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "winking",
+      "prop": "banana",
+      "backdrop": "comic_cream",
+      "speechBubble": "BA-BA-NA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-014",
+    "character": "Kevin",
+    "movie": "Minions (2015)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Smiling",
+    "secondaryExpression": "Happy",
+    "compoundTags": [
+      "Awkward + smiling",
+      "Affectionate + happy"
+    ],
+    "imageRef": "minion://kevin/hd-credits-1",
+    "imageUrl": "/memes/hd-credits-1.webp",
+    "assetType": "movie-still",
+    "caption": "Posing nicely for the family photo after making a mess.",
+    "alternativeCaptions": [
+      "Who, us? Innocent angels.",
+      "Smiling straight through the chaos."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "grin",
+      "prop": "sparkles",
+      "backdrop": "denim_blue",
+      "speechBubble": "BELLO!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-015",
+    "character": "Dave",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Awkwardness",
+    "vaultTags": [
+      "Awkward"
+    ],
+    "specificExpression": "Awkward",
+    "secondaryExpression": "Embarrassed",
+    "compoundTags": [
+      "Awkward + smiling"
+    ],
+    "imageRef": "minion://dave/hd-credits-2",
+    "imageUrl": "/memes/hd-credits-2.webp",
+    "assetType": "movie-still",
+    "caption": "Waving back at someone who was waving behind you.",
+    "alternativeCaptions": [
+      "Trying to look normal after tripping on flat ground.",
+      "Polite panic smile engaged."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "awkward",
+      "prop": "sweat",
+      "backdrop": "comic_cream",
+      "speechBubble": "HEH...",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-016",
+    "character": "Bob",
+    "movie": "Minions (2015)",
+    "category": "Other",
+    "vaultTags": [
+      "Confused"
+    ],
+    "specificExpression": "Curious",
+    "secondaryExpression": "Puzzled",
+    "compoundTags": [
+      "Confused + amused"
+    ],
+    "imageRef": "minion://bob/hd-minions-01",
+    "imageUrl": "/memes/hd-minions-01.webp",
+    "assetType": "movie-still",
+    "caption": "Me investigating the mysterious noise coming from the fridge.",
+    "alternativeCaptions": [
+      "Wait, what did you just say?!",
+      "Full squad curiosity mode."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "curious",
+      "prop": "question_marks",
+      "backdrop": "denim_blue",
+      "speechBubble": "OOH?",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-017",
+    "character": "Stuart",
+    "movie": "Minions (2015)",
+    "category": "Boredom & Tiredness",
+    "vaultTags": [
+      "Sleepy",
+      "Sad"
+    ],
+    "specificExpression": "Exhausted",
+    "secondaryExpression": "Sleepy",
+    "compoundTags": [
+      "Sleepy + bored"
+    ],
+    "imageRef": "minion://stuart/hd-minions-02",
+    "imageUrl": "/memes/hd-minions-02.webp",
+    "assetType": "movie-still",
+    "caption": "Running up one flight of stairs and questioning my life choices.",
+    "alternativeCaptions": [
+      "Zero stamina, maximum drama.",
+      "Need water and a 12-hour nap."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "sleepy",
+      "prop": "sweat",
+      "backdrop": "chaos_orange",
+      "speechBubble": "WHEW...",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-018",
+    "character": "Kevin",
+    "movie": "Minions (2015)",
+    "category": "Surprise",
+    "vaultTags": [
+      "Shocked"
+    ],
+    "specificExpression": "Shocked",
+    "secondaryExpression": "Surprised",
+    "compoundTags": [
+      "Shocked + confused",
+      "Scared + nervous"
+    ],
+    "imageRef": "minion://kevin/hd-minions-03",
+    "imageUrl": "/memes/hd-minions-03.webp",
+    "assetType": "movie-still",
+    "caption": "Opening your banking app after an innocent weekend trip.",
+    "alternativeCaptions": [
+      "Did I really spend that much on iced lattes?",
+      "Full panic eyebrow elevation."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "shocked",
+      "prop": "siren",
+      "backdrop": "chaos_orange",
+      "speechBubble": "WAIT WHAT?!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-019",
+    "character": "Kevin",
+    "movie": "Minions (2015)",
+    "category": "Confusion",
+    "vaultTags": [
+      "Suspicious",
+      "Confused"
+    ],
+    "specificExpression": "Suspicious",
+    "secondaryExpression": "Sarcastic",
+    "compoundTags": [
+      "Suspicious + skeptical"
+    ],
+    "imageRef": "minion://kevin/hd-minions-05",
+    "imageUrl": "/memes/hd-minions-05.webp",
+    "assetType": "movie-still",
+    "caption": "When the quiet friend suddenly says \"so don’t get mad, right...\"",
+    "alternativeCaptions": [
+      "Side-eye accuracy at 100%.",
+      "I know something sketchy is happening."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "skeptical",
+      "prop": "question_marks",
+      "backdrop": "midnight_slate",
+      "speechBubble": "HMMM...",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-020",
+    "character": "Stuart",
+    "movie": "Minions: The Rise of Gru (2022)",
+    "category": "Surprise",
+    "vaultTags": [
+      "Shocked"
+    ],
+    "specificExpression": "Surprised",
+    "secondaryExpression": "Extremely excited",
+    "compoundTags": [
+      "Happy + surprised",
+      "Shocked + confused"
+    ],
+    "imageRef": "minion://stuart/hd-rog-2213",
+    "imageUrl": "/memes/hd-rog-2213.webp",
+    "assetType": "movie-still",
+    "caption": "Realizing the secret plot twist five seconds before everyone else.",
+    "alternativeCaptions": [
+      "Mind blown in 1970s San Francisco.",
+      "Wait — hold everything!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions: The Rise of Gru (2022) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "jawdrop",
+      "prop": "sparkles",
+      "backdrop": "disco_gold",
+      "speechBubble": "WHOA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-021",
+    "character": "Bob",
+    "movie": "Minions: The Rise of Gru (2022)",
+    "category": "Awkwardness",
+    "vaultTags": [
+      "Awkward",
+      "Shocked"
+    ],
+    "specificExpression": "Nervous",
+    "secondaryExpression": "Scared",
+    "compoundTags": [
+      "Scared + nervous",
+      "Awkward + smiling"
+    ],
+    "imageRef": "minion://bob/hd-rog-4653",
+    "imageUrl": "/memes/hd-rog-4653.webp",
+    "assetType": "movie-still",
+    "caption": "Hearing footsteps when you were supposed to be asleep.",
+    "alternativeCaptions": [
+      "Acting cool while panicking internally.",
+      "Sweat level: tropical."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions: The Rise of Gru (2022) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "nervous",
+      "prop": "sweat",
+      "backdrop": "chaos_orange",
+      "speechBubble": "UH OH...",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-022",
+    "character": "Kevin",
+    "movie": "Minions: The Rise of Gru (2022)",
+    "category": "Surprise",
+    "vaultTags": [
+      "Shocked",
+      "Awkward"
+    ],
+    "specificExpression": "Scared",
+    "secondaryExpression": "Nervous",
+    "compoundTags": [
+      "Scared + nervous",
+      "Shocked + confused"
+    ],
+    "imageRef": "minion://kevin/hd-rog-4861",
+    "imageUrl": "/memes/hd-rog-4861.webp",
+    "assetType": "movie-still",
+    "caption": "When you drop your phone face-down on concrete.",
+    "alternativeCaptions": [
+      "Please don’t be cracked, please don’t be cracked.",
+      "Instant heart-rate spike."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions: The Rise of Gru (2022) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "scared",
+      "prop": "sweat",
+      "backdrop": "midnight_slate",
+      "speechBubble": "YIKES!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-023",
+    "character": "Otto",
+    "movie": "Minions: The Rise of Gru (2022)",
+    "category": "Other",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Relieved",
+    "secondaryExpression": "Smiling",
+    "compoundTags": [
+      "Happy + surprised"
+    ],
+    "imageRef": "minion://otto/hd-rog-5224",
+    "imageUrl": "/memes/hd-rog-5224.webp",
+    "assetType": "movie-still",
+    "caption": "When the \"urgent email\" turns out to be a false alarm.",
+    "alternativeCaptions": [
+      "Found the lost pet rock AND the snacks!",
+      "Deep sigh of pure relief."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions: The Rise of Gru (2022) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "relieved",
+      "prop": "pet_rock",
+      "backdrop": "sunburst_yellow",
+      "speechBubble": "PHEW!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-024",
+    "character": "Bob",
+    "movie": "Minions (2015)",
+    "category": "Boredom & Tiredness",
+    "vaultTags": [
+      "Sleepy"
+    ],
+    "specificExpression": "Sleepy",
+    "secondaryExpression": "Exhausted",
+    "compoundTags": [
+      "Sleepy + bored"
+    ],
+    "imageRef": "minion://bob/hd-trio-living",
+    "imageUrl": "/memes/hd-trio-living.webp",
+    "assetType": "movie-still",
+    "caption": "The entire friend group 20 minutes into movie night.",
+    "alternativeCaptions": [
+      "Said we’d stay up till 2 AM, asleep by 9:40.",
+      "Cozy hibernation activated."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "sleepy",
+      "prop": "zzz",
+      "backdrop": "comic_cream",
+      "speechBubble": "ZZZ...",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-025",
+    "character": "Bob",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Confusion",
+    "vaultTags": [
+      "Confused"
+    ],
+    "specificExpression": "Confused",
+    "secondaryExpression": "Puzzled",
+    "compoundTags": [
+      "Confused + amused",
+      "Shocked + confused"
+    ],
+    "imageRef": "minion://bob/bob-captured",
+    "imageUrl": "/memes/bob-captured.webp",
+    "assetType": "movie-still",
+    "caption": "Waking up from a 20-minute nap in a different century.",
+    "alternativeCaptions": [
+      "What day is it and why am I dizzy?",
+      "Wait — how did we get here?"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "confused",
+      "prop": "question_marks",
+      "backdrop": "denim_blue",
+      "speechBubble": "HUH?!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-026",
+    "character": "Bob",
+    "movie": "Minions (2015)",
+    "category": "Awkwardness",
+    "vaultTags": [
+      "Awkward"
+    ],
+    "specificExpression": "Embarrassed",
+    "secondaryExpression": "Awkward",
+    "compoundTags": [
+      "Awkward + smiling",
+      "Scared + nervous"
+    ],
+    "imageRef": "minion://bob/bob-hiding",
+    "imageUrl": "/memes/bob-hiding.webp",
+    "assetType": "movie-still",
+    "caption": "Hiding behind the couch after replying \"you too\" to the waiter.",
+    "alternativeCaptions": [
+      "Social battery hit 0.001%.",
+      "Pretend nobody saw that."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "awkward",
+      "prop": "sweat",
+      "backdrop": "comic_cream",
+      "speechBubble": "PEEK...",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-027",
+    "character": "Bob",
+    "movie": "Minions (2015)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Mischievous",
+      "Happy"
+    ],
+    "specificExpression": "Mischievous",
+    "secondaryExpression": "Playful",
+    "compoundTags": [
+      "Excited + mischievous"
+    ],
+    "imageRef": "minion://bob/bob-portrait",
+    "imageUrl": "/memes/bob-portrait.webp",
+    "assetType": "movie-still",
+    "caption": "Walking past the \"Do Not Touch\" sign with full confidence.",
+    "alternativeCaptions": [
+      "The rules politely skipped me.",
+      "Tiny overalls, enormous confidence."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "smirk",
+      "prop": "sparkles",
+      "backdrop": "comic_cream",
+      "speechBubble": "HEHEHE",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-028",
+    "character": "Bob",
+    "movie": "Minions (2015)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Affectionate",
+    "secondaryExpression": "Happy",
+    "compoundTags": [
+      "Affectionate + happy"
+    ],
+    "imageRef": "minion://bob/bob-teddy",
+    "imageUrl": "/memes/bob-teddy.webp",
+    "assetType": "movie-still",
+    "caption": "Holding onto my comfort hoodie like it owes me emotional rent.",
+    "alternativeCaptions": [
+      "Me and Tim against the world.",
+      "Maximum Wholesome Energy."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "affectionate",
+      "prop": "teddy",
+      "backdrop": "comic_cream",
+      "speechBubble": "TIM!!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-029",
+    "character": "Bob",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Happy",
+      "Mischievous"
+    ],
+    "specificExpression": "Extremely excited",
+    "secondaryExpression": "Surprised",
+    "compoundTags": [
+      "Happy + surprised",
+      "Excited + mischievous"
+    ],
+    "imageRef": "minion://bob/bob-yay",
+    "imageUrl": "/memes/bob-yay.webp",
+    "assetType": "movie-still",
+    "caption": "When plans get cancelled and nobody is mad about staying home.",
+    "alternativeCaptions": [
+      "Jumping for joy like free Wi-Fi just kicked in.",
+      "Peak celebration stance!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "joy",
+      "prop": "bananas_rain",
+      "backdrop": "sunburst_yellow",
+      "speechBubble": "YAAAAY!",
+      "goggleTint": "starry"
+    }
+  },
+  {
+    "id": "mm-030",
+    "character": "Carl",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Surprise",
+    "vaultTags": [
+      "Shocked"
+    ],
+    "specificExpression": "Shocked",
+    "secondaryExpression": "Surprised",
+    "compoundTags": [
+      "Shocked + confused",
+      "Scared + nervous"
+    ],
+    "imageRef": "minion://carl/carl-alert",
+    "imageUrl": "/memes/carl-alert.webp",
+    "assetType": "movie-still",
+    "caption": "Sounding the group alarm when someone leaves a message on read.",
+    "alternativeCaptions": [
+      "BEE-DO BEE-DO!! Emergency snack shortage!",
+      "Sound levels exceeding neighborhood limits."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "shocked",
+      "prop": "siren",
+      "backdrop": "alert_red",
+      "speechBubble": "BEE-DO!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-031",
+    "character": "Carl",
+    "movie": "Despicable Me (2010)",
+    "category": "Boredom & Tiredness",
+    "vaultTags": [
+      "Random",
+      "Sleepy"
+    ],
+    "specificExpression": "Neutral",
+    "secondaryExpression": "Bored",
+    "compoundTags": [
+      "Sleepy + bored"
+    ],
+    "imageRef": "minion://carl/carl-clean",
+    "imageUrl": "/memes/carl-clean.webp",
+    "assetType": "movie-still",
+    "caption": "Standing calmly while everything burns politely in the background.",
+    "alternativeCaptions": [
+      "Default idle animation running.",
+      "Wait... is that my cue?"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "neutral",
+      "prop": "none",
+      "backdrop": "comic_cream",
+      "speechBubble": "...",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-032",
+    "character": "Dave",
+    "movie": "Despicable Me (2010)",
+    "category": "Anger",
+    "vaultTags": [
+      "Angry"
+    ],
+    "specificExpression": "Frustrated",
+    "secondaryExpression": "Angry",
+    "compoundTags": [
+      "Angry + disappointed"
+    ],
+    "imageRef": "minion://dave/dave-banana",
+    "imageUrl": "/memes/dave-banana.webp",
+    "assetType": "movie-still",
+    "caption": "Staring at the loading spinner at 99% for ten straight minutes.",
+    "alternativeCaptions": [
+      "Why is the Wi-Fi acting personally offended?",
+      "Silent simmering annoyance."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "angry",
+      "prop": "none",
+      "backdrop": "comic_cream",
+      "speechBubble": "UGH...",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-033",
+    "character": "Dave",
+    "movie": "Despicable Me (2010)",
+    "category": "Other",
+    "vaultTags": [
+      "Mischievous",
+      "Suspicious"
+    ],
+    "specificExpression": "Sarcastic",
+    "secondaryExpression": "Unimpressed",
+    "compoundTags": [
+      "Suspicious + skeptical",
+      "Confused + amused"
+    ],
+    "imageRef": "minion://dave/dave-glasses",
+    "imageUrl": "/memes/dave-glasses.webp",
+    "assetType": "movie-still",
+    "caption": "Oh wow, tell me again how you \"almost\" went to the gym.",
+    "alternativeCaptions": [
+      "3D glasses on for extra dramatic judgment.",
+      "Sure, totally believable."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "smirk",
+      "prop": "none",
+      "backdrop": "chaos_orange",
+      "speechBubble": "COOL STORY",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-034",
+    "character": "Dave",
+    "movie": "Despicable Me (2010)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Happy",
+      "Mischievous"
+    ],
+    "specificExpression": "Playful",
+    "secondaryExpression": "Mischievous",
+    "compoundTags": [
+      "Excited + mischievous",
+      "Proud + playful"
+    ],
+    "imageRef": "minion://dave/dave-question",
+    "imageUrl": "/memes/dave-question.webp",
+    "assetType": "movie-still",
+    "caption": "Showing up unannounced with iced coffee and zero warning.",
+    "alternativeCaptions": [
+      "Ready for nonsense at short notice.",
+      "Smiling way too brightly for 7 AM."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "winking",
+      "prop": "sparkles",
+      "backdrop": "denim_blue",
+      "speechBubble": "HIYA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-035",
+    "character": "Dave",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Sadness",
+    "vaultTags": [
+      "Sad"
+    ],
+    "specificExpression": "Sad",
+    "secondaryExpression": "Disappointed",
+    "compoundTags": [
+      "Angry + disappointed"
+    ],
+    "imageRef": "minion://dave/dave-sad",
+    "imageUrl": "/memes/dave-sad.webp",
+    "assetType": "movie-still",
+    "caption": "When the bakery sells the last croissant to the person ahead of you.",
+    "alternativeCaptions": [
+      "Rainy window music playing in my head.",
+      "My disappointment is immeasurable."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "sad",
+      "prop": "none",
+      "backdrop": "midnight_slate",
+      "speechBubble": "NO BANANA",
+      "goggleTint": "foggy"
+    }
+  },
+  {
+    "id": "mm-036",
+    "character": "Dave",
+    "movie": "Despicable Me (2010)",
+    "category": "Surprise",
+    "vaultTags": [
+      "Shocked",
+      "Awkward"
+    ],
+    "specificExpression": "Scared",
+    "secondaryExpression": "Nervous",
+    "compoundTags": [
+      "Scared + nervous",
+      "Shocked + confused"
+    ],
+    "imageRef": "minion://dave/dave-scream",
+    "imageUrl": "/memes/dave-scream.webp",
+    "assetType": "movie-still",
+    "caption": "When the spider on the ceiling vanishes while you blinked.",
+    "alternativeCaptions": [
+      "Abort mission! Abandon the house!",
+      "Pure unfiltered terror."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "scared",
+      "prop": "fire",
+      "backdrop": "alert_red",
+      "speechBubble": "AAAAAH!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-037",
+    "character": "Jerry",
+    "movie": "Despicable Me 3 (2017)",
+    "category": "Confusion",
+    "vaultTags": [
+      "Confused"
+    ],
+    "specificExpression": "Confused",
+    "secondaryExpression": "Puzzled",
+    "compoundTags": [
+      "Confused + amused",
+      "Shocked + confused"
+    ],
+    "imageRef": "minion://jerry/dm3-twin",
+    "imageUrl": "/memes/dm3-twin.webp",
+    "assetType": "movie-still",
+    "caption": "Finding out there’s an even more chaotic version of your bestie.",
+    "alternativeCaptions": [
+      "Seeing double before even putting on glasses.",
+      "Wait — who is who?!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 3 (2017) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "confused",
+      "prop": "question_marks",
+      "backdrop": "sunburst_yellow",
+      "speechBubble": "WAIT... TWO?!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-038",
+    "character": "Kevin",
+    "movie": "Despicable Me (2010)",
+    "category": "Sadness",
+    "vaultTags": [
+      "Sad",
+      "Angry"
+    ],
+    "specificExpression": "Disappointed",
+    "secondaryExpression": "Unimpressed",
+    "compoundTags": [
+      "Angry + disappointed"
+    ],
+    "imageRef": "minion://kevin/grus-plan",
+    "imageUrl": "/memes/grus-plan.jpg",
+    "assetType": "movie-still",
+    "caption": "Step 1: Make a brilliant plan. Step 3: Forget Step 2 completely.",
+    "alternativeCaptions": [
+      "Wait... read that presentation slide back to me.",
+      "Wait, did I write that?!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "sad",
+      "prop": "none",
+      "backdrop": "comic_cream",
+      "speechBubble": "WAIT A SEC",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-039",
+    "character": "Jerry",
+    "movie": "Despicable Me (2010)",
+    "category": "Surprise",
+    "vaultTags": [
+      "Shocked"
+    ],
+    "specificExpression": "Surprised",
+    "secondaryExpression": "Extremely excited",
+    "compoundTags": [
+      "Happy + surprised",
+      "Shocked + confused"
+    ],
+    "imageRef": "minion://jerry/jerry-banana",
+    "imageUrl": "/memes/jerry-banana.webp",
+    "assetType": "movie-still",
+    "caption": "Finding out the plot twist spoiler right before pressing play.",
+    "alternativeCaptions": [
+      "Wait... that wasn’t in the trailer!",
+      "Jaw literally dropped to the floor."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "jawdrop",
+      "prop": "banana",
+      "backdrop": "midnight_slate",
+      "speechBubble": "WHOA!!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-040",
+    "character": "Jerry",
+    "movie": "Despicable Me (2010)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Happy",
+    "secondaryExpression": "Smiling",
+    "compoundTags": [
+      "Happy + surprised",
+      "Affectionate + happy"
+    ],
+    "imageRef": "minion://jerry/jerry-highfive",
+    "imageUrl": "/memes/jerry-highfive.webp",
+    "assetType": "movie-still",
+    "caption": "Nailing a parallel park on the first try with witnesses.",
+    "alternativeCaptions": [
+      "Peak teamwork celebrating small victories.",
+      "Yes!! We actually pulled it off!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "joy",
+      "prop": "sparkles",
+      "backdrop": "denim_blue",
+      "speechBubble": "HIGH FIVE!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-041",
+    "character": "Jorge",
+    "movie": "Despicable Me (2010)",
+    "category": "Confusion",
+    "vaultTags": [
+      "Suspicious",
+      "Confused"
+    ],
+    "specificExpression": "Suspicious",
+    "secondaryExpression": "Sarcastic",
+    "compoundTags": [
+      "Suspicious + skeptical"
+    ],
+    "imageRef": "minion://jorge/jorge-suspicious",
+    "imageUrl": "/memes/jorge-suspicious.webp",
+    "assetType": "movie-still",
+    "caption": "Watching someone claim \"I barely studied\" then score 98%.",
+    "alternativeCaptions": [
+      "Hands in pockets, trust level zero.",
+      "I am keeping both eyes on that cookie jar."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "skeptical",
+      "prop": "none",
+      "backdrop": "comic_cream",
+      "speechBubble": "REALLY?",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-042",
+    "character": "Kevin",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Boredom & Tiredness",
+    "vaultTags": [
+      "Sleepy"
+    ],
+    "specificExpression": "Bored",
+    "secondaryExpression": "Unimpressed",
+    "compoundTags": [
+      "Sleepy + bored"
+    ],
+    "imageRef": "minion://kevin/kevin-bored",
+    "imageUrl": "/memes/kevin-bored.webp",
+    "assetType": "movie-still",
+    "caption": "Hour two of a meeting that literally could have been three emojis.",
+    "alternativeCaptions": [
+      "Brain officially left the building.",
+      "Waiting for Friday since Tuesday morning."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "bored",
+      "prop": "none",
+      "backdrop": "midnight_slate",
+      "speechBubble": "YAWN...",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-043",
+    "character": "Kevin",
+    "movie": "Despicable Me (2010)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Smiling",
+    "secondaryExpression": "Happy",
+    "compoundTags": [
+      "Awkward + smiling",
+      "Affectionate + happy"
+    ],
+    "imageRef": "minion://kevin/kevin-cheese",
+    "imageUrl": "/memes/kevin-cheese.webp",
+    "assetType": "movie-still",
+    "caption": "My proud smile after fixing the printer by turning it off and on.",
+    "alternativeCaptions": [
+      "Tech genius level unlocked.",
+      "Give me a Nobel Prize for this lunchbox."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "grin",
+      "prop": "sparkles",
+      "backdrop": "sunburst_yellow",
+      "speechBubble": "CHEESE!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-044",
+    "character": "Kevin",
+    "movie": "Minions (2015)",
+    "category": "Other",
+    "vaultTags": [
+      "Mischievous",
+      "Suspicious"
+    ],
+    "specificExpression": "Sarcastic",
+    "secondaryExpression": "Unimpressed",
+    "compoundTags": [
+      "Suspicious + skeptical",
+      "Confused + amused"
+    ],
+    "imageRef": "minion://kevin/kevin-portrait",
+    "imageUrl": "/memes/kevin-portrait.webp",
+    "assetType": "movie-still",
+    "caption": "When someone explains your own job back to you incorrectly.",
+    "alternativeCaptions": [
+      "Cool. Let me know how that works out.",
+      "Polite eyebrow judgment."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "smirk",
+      "prop": "none",
+      "backdrop": "comic_cream",
+      "speechBubble": "OH REALLY?",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-045",
+    "character": "Kevin",
+    "movie": "Despicable Me (2010)",
+    "category": "Surprise",
+    "vaultTags": [
+      "Shocked",
+      "Awkward"
+    ],
+    "specificExpression": "Scared",
+    "secondaryExpression": "Nervous",
+    "compoundTags": [
+      "Scared + nervous",
+      "Shocked + confused"
+    ],
+    "imageRef": "minion://kevin/kevin-terrified",
+    "imageUrl": "/memes/kevin-terrified.webp",
+    "assetType": "movie-still",
+    "caption": "Hearing \"we need to talk\" with zero additional context.",
+    "alternativeCaptions": [
+      "Every mistake from 2016 flashing before my eyes.",
+      "My soul temporarily left the chat."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "scared",
+      "prop": "sweat",
+      "backdrop": "midnight_slate",
+      "speechBubble": "EEEEK!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-046",
+    "character": "Kevin",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Confusion",
+    "vaultTags": [
+      "Confused"
+    ],
+    "specificExpression": "Puzzled",
+    "secondaryExpression": "Confused",
+    "compoundTags": [
+      "Confused + amused",
+      "Suspicious + skeptical"
+    ],
+    "imageRef": "minion://kevin/kevin-watch",
+    "imageUrl": "/memes/kevin-watch.webp",
+    "assetType": "movie-still",
+    "caption": "Reading the same sentence six times and understanding zero words.",
+    "alternativeCaptions": [
+      "Wait... how does math even math?",
+      "Tilted goggles trying to compute."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "curious",
+      "prop": "question_marks",
+      "backdrop": "midnight_slate",
+      "speechBubble": "WAIT...",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-047",
+    "character": "Stuart",
+    "movie": "Minions (2015)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Mischievous",
+      "Happy"
+    ],
+    "specificExpression": "Mischievous",
+    "secondaryExpression": "Playful",
+    "compoundTags": [
+      "Excited + mischievous"
+    ],
+    "imageRef": "minion://stuart/king-bob",
+    "imageUrl": "/memes/king-bob.webp",
+    "assetType": "movie-still",
+    "caption": "Relaxing in the bubble bath knowing I caused 100% of the drama.",
+    "alternativeCaptions": [
+      "Not a single regret in those goggles.",
+      "Living rent-free in luxury."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "smirk",
+      "prop": "none",
+      "backdrop": "denim_blue",
+      "speechBubble": "HEHE...",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-048",
+    "character": "Otto",
+    "movie": "Minions: The Rise of Gru (2022)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Affectionate",
+    "secondaryExpression": "Happy",
+    "compoundTags": [
+      "Affectionate + happy"
+    ],
+    "imageRef": "minion://otto/otto-angel",
+    "imageUrl": "/memes/otto-angel.webp",
+    "assetType": "movie-still",
+    "caption": "Giving puppy-dog eyes hoping someone shares their fries.",
+    "alternativeCaptions": [
+      "Purest innocent angel face ever.",
+      "Would you say no to these goggles?"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions: The Rise of Gru (2022) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "affectionate",
+      "prop": "heart",
+      "backdrop": "sunburst_yellow",
+      "speechBubble": "AWAIT?!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-049",
+    "character": "Otto",
+    "movie": "Minions: The Rise of Gru (2022)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Affectionate",
+    "secondaryExpression": "Happy",
+    "compoundTags": [
+      "Affectionate + happy"
+    ],
+    "imageRef": "minion://otto/otto-love",
+    "imageUrl": "/memes/otto-love.webp",
+    "assetType": "movie-still",
+    "caption": "When you trade a priceless artifact for a smiley pet rock.",
+    "alternativeCaptions": [
+      "Heart eyes for snack time.",
+      "Zero hesitation, maximum affection."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions: The Rise of Gru (2022) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "affectionate",
+      "prop": "pet_rock",
+      "backdrop": "banana_confetti",
+      "speechBubble": "LOVE IT!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-050",
+    "character": "Otto",
+    "movie": "Minions: The Rise of Gru (2022)",
+    "category": "Other",
+    "vaultTags": [
+      "Confused"
+    ],
+    "specificExpression": "Curious",
+    "secondaryExpression": "Puzzled",
+    "compoundTags": [
+      "Confused + amused"
+    ],
+    "imageRef": "minion://otto/otto-portrait",
+    "imageUrl": "/memes/otto-portrait.webp",
+    "assetType": "movie-still",
+    "caption": "Ready to talk for 45 straight minutes about a shiny rock I found.",
+    "alternativeCaptions": [
+      "Wide-eyed chatterbox ready for adventure.",
+      "Braces gleaming, zero brakes."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions: The Rise of Gru (2022) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "curious",
+      "prop": "sparkles",
+      "backdrop": "comic_cream",
+      "speechBubble": "BELLO!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-051",
+    "character": "Phil",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Awkwardness",
+    "vaultTags": [
+      "Awkward"
+    ],
+    "specificExpression": "Awkward",
+    "secondaryExpression": "Embarrassed",
+    "compoundTags": [
+      "Awkward + smiling"
+    ],
+    "imageRef": "minion://phil/phil-hawaii",
+    "imageUrl": "/memes/phil-hawaii.webp",
+    "assetType": "movie-still",
+    "caption": "Peeking out the door in sweatpants when the delivery driver rings.",
+    "alternativeCaptions": [
+      "Pretending I am totally put-together.",
+      "Hold on, let me hide the mess!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "awkward",
+      "prop": "sweat",
+      "backdrop": "comic_cream",
+      "speechBubble": "OH... HI",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-052",
+    "character": "Phil",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Other",
+    "vaultTags": [
+      "Happy",
+      "Mischievous"
+    ],
+    "specificExpression": "Proud",
+    "secondaryExpression": "Smiling",
+    "compoundTags": [
+      "Proud + playful"
+    ],
+    "imageRef": "minion://phil/phil-maid",
+    "imageUrl": "/memes/phil-maid.webp",
+    "assetType": "movie-still",
+    "caption": "Deep-cleaning one shelf and acting like I renovated the whole house.",
+    "alternativeCaptions": [
+      "Employee of the month in a feather duster.",
+      "Respect the hustle!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "proud",
+      "prop": "sparkles",
+      "backdrop": "denim_blue",
+      "speechBubble": "NAILED IT!",
+      "goggleTint": "starry"
+    }
+  },
+  {
+    "id": "mm-053",
+    "character": "Stuart",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Mischievous",
+      "Happy"
+    ],
+    "specificExpression": "Mischievous",
+    "secondaryExpression": "Playful",
+    "compoundTags": [
+      "Excited + mischievous"
+    ],
+    "imageRef": "minion://stuart/stuart-flirt",
+    "imageUrl": "/memes/stuart-flirt.webp",
+    "assetType": "movie-still",
+    "caption": "When your bold prediction was 100% right and nobody listened.",
+    "alternativeCaptions": [
+      "I told you so — in slow motion.",
+      "Single-goggle rizz activated."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "smirk",
+      "prop": "none",
+      "backdrop": "sunburst_yellow",
+      "speechBubble": "HEY THERE",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-054",
+    "character": "Stuart",
+    "movie": "Minions (2015)",
+    "category": "Anger",
+    "vaultTags": [
+      "Suspicious",
+      "Angry"
+    ],
+    "specificExpression": "Jealous",
+    "secondaryExpression": "Suspicious",
+    "compoundTags": [
+      "Jealous + annoyed",
+      "Suspicious + skeptical"
+    ],
+    "imageRef": "minion://stuart/stuart-glare",
+    "imageUrl": "/memes/stuart-glare.webp",
+    "assetType": "movie-still",
+    "caption": "Staring at someone taking the bigger slice of cake.",
+    "alternativeCaptions": [
+      "Look at them getting the window seat...",
+      "That banana was legally mine."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "jealous",
+      "prop": "none",
+      "backdrop": "chaos_orange",
+      "speechBubble": "MINE!!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-055",
+    "character": "Stuart",
+    "movie": "Minions (2015)",
+    "category": "Other",
+    "vaultTags": [
+      "Confused"
+    ],
+    "specificExpression": "Curious",
+    "secondaryExpression": "Puzzled",
+    "compoundTags": [
+      "Confused + amused"
+    ],
+    "imageRef": "minion://stuart/stuart-guitar",
+    "imageUrl": "/memes/stuart-guitar.webp",
+    "assetType": "movie-still",
+    "caption": "Walking through downtown waiting for someone to notice our cardboard sign.",
+    "alternativeCaptions": [
+      "Tourist energy turned up to eleven.",
+      "Rockstar + Teddy + Tall guy vibes."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "curious",
+      "prop": "guitar",
+      "backdrop": "comic_cream",
+      "speechBubble": "BOO YA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-056",
+    "character": "Stuart",
+    "movie": "Despicable Me (2010)",
+    "category": "Anger",
+    "vaultTags": [
+      "Angry",
+      "Suspicious"
+    ],
+    "specificExpression": "Disgusted",
+    "secondaryExpression": "Unimpressed",
+    "compoundTags": [
+      "Suspicious + skeptical"
+    ],
+    "imageRef": "minion://stuart/stuart-pink",
+    "imageUrl": "/memes/stuart-pink.webp",
+    "assetType": "movie-still",
+    "caption": "Touching a wet mystery crumb while washing the dishes.",
+    "alternativeCaptions": [
+      "Whole body instantly recoiled.",
+      "No thank you, delete this texture."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "disgusted",
+      "prop": "none",
+      "backdrop": "midnight_slate",
+      "speechBubble": "EW!!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-057",
+    "character": "Tim",
+    "movie": "Despicable Me (2010)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Happy",
+      "Mischievous"
+    ],
+    "specificExpression": "Playful",
+    "secondaryExpression": "Mischievous",
+    "compoundTags": [
+      "Excited + mischievous",
+      "Proud + playful"
+    ],
+    "imageRef": "minion://tim/stuart-smirk",
+    "imageUrl": "/memes/stuart-smirk.webp",
+    "assetType": "movie-still",
+    "caption": "Celebrating turning the living room into a toilet-paper fortress.",
+    "alternativeCaptions": [
+      "Chaos mission: 100% accomplished.",
+      "Zero regrets, send help."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "winking",
+      "prop": "sparkles",
+      "backdrop": "chaos_orange",
+      "speechBubble": "HAHA YES!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-058",
+    "character": "Tim",
+    "movie": "Despicable Me (2010)",
+    "category": "Boredom & Tiredness",
+    "vaultTags": [
+      "Sleepy",
+      "Suspicious"
+    ],
+    "specificExpression": "Unimpressed",
+    "secondaryExpression": "Sarcastic",
+    "compoundTags": [
+      "Sleepy + bored",
+      "Suspicious + skeptical"
+    ],
+    "imageRef": "minion://tim/tim-stare",
+    "imageUrl": "/memes/tim-stare.webp",
+    "assetType": "movie-still",
+    "caption": "Me watching my friend make the exact mistake I warned them about.",
+    "alternativeCaptions": [
+      "1,000-yard deadpan goggle stare.",
+      "Every single Tuesday afternoon."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "bored",
+      "prop": "none",
+      "backdrop": "midnight_slate",
+      "speechBubble": "SERIOUSLY?",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-059",
+    "character": "Bob",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Sadness",
+    "vaultTags": [
+      "Sad"
+    ],
+    "specificExpression": "Crying",
+    "secondaryExpression": "Sad",
+    "compoundTags": [
+      "Sad + crying"
+    ],
+    "imageRef": "minion://bob/trio-plea",
+    "imageUrl": "/memes/trio-plea.webp",
+    "assetType": "movie-still",
+    "caption": "Begging for five more minutes of sleep before the third alarm.",
+    "alternativeCaptions": [
+      "Puppy eyes cranked up to 1000%.",
+      "Don’t leave us without snacks!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "tears",
+      "prop": "sweat",
+      "backdrop": "denim_blue",
+      "speechBubble": "PLEEEASE!",
+      "goggleTint": "foggy"
+    }
+  },
+  {
+    "id": "mm-060",
+    "character": "Stuart",
+    "movie": "Despicable Me (2010)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Happy",
+    "secondaryExpression": "Smiling",
+    "compoundTags": [
+      "Happy + smiling"
+    ],
+    "imageRef": "minion://stuart/dm1-stuart-intro",
+    "imageUrl": "/memes/mv-dm1-stuart-intro.webp",
+    "assetType": "movie-still",
+    "caption": "Walking out of class five minutes early on a Friday.",
+    "alternativeCaptions": [
+      "Pure serotonin in blue denim.",
+      "Zero problems detected, only snacks."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "joy",
+      "prop": "banana",
+      "backdrop": "denim_blue",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-061",
+    "character": "Tim",
+    "movie": "Despicable Me (2010)",
+    "category": "Boredom & Tiredness",
+    "vaultTags": [
+      "Sleepy"
+    ],
+    "specificExpression": "Bored",
+    "secondaryExpression": "Unimpressed",
+    "compoundTags": [
+      "Bored + unimpressed"
+    ],
+    "imageRef": "minion://tim/dm1-tim-stuart",
+    "imageUrl": "/memes/mv-dm1-tim-stuart.webp",
+    "assetType": "movie-still",
+    "caption": "Minute forty of a two-minute tutorial.",
+    "alternativeCaptions": [
+      "Staring into space until further notice.",
+      "Wake me up when there are bananas."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "bored",
+      "prop": "banana",
+      "backdrop": "chaos_orange",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-062",
+    "character": "Jorge",
+    "movie": "Despicable Me (2010)",
+    "category": "Other",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Curious",
+    "secondaryExpression": "Puzzled",
+    "compoundTags": [
+      "Curious + puzzled"
+    ],
+    "imageRef": "minion://jorge/dm1-jorge-still",
+    "imageUrl": "/memes/mv-dm1-jorge-still.webp",
+    "assetType": "movie-still",
+    "caption": "Peeking through the blinds the second a delivery truck parks outside.",
+    "alternativeCaptions": [
+      "Wait — what is inside THAT box?",
+      "Detective goggles fully engaged."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "curious",
+      "prop": "banana",
+      "backdrop": "comic_cream",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-063",
+    "character": "Stuart",
+    "movie": "Despicable Me (2010)",
+    "category": "Sadness",
+    "vaultTags": [
+      "Sad"
+    ],
+    "specificExpression": "Sad",
+    "secondaryExpression": "Disappointed",
+    "compoundTags": [
+      "Sad + disappointed"
+    ],
+    "imageRef": "minion://stuart/dm1-kiss-goodbye",
+    "imageUrl": "/memes/mv-dm1-kiss-goodbye.webp",
+    "assetType": "movie-still",
+    "caption": "When the ice cream drops two steps outside the shop.",
+    "alternativeCaptions": [
+      "Staring at an empty snack wrapper in silence.",
+      "Emotional damage level: no banana left."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "sad",
+      "prop": "banana",
+      "backdrop": "banana_confetti",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-064",
+    "character": "Stuart",
+    "movie": "Despicable Me (2010)",
+    "category": "Confusion",
+    "vaultTags": [
+      "Confused"
+    ],
+    "specificExpression": "Confused",
+    "secondaryExpression": "Puzzled",
+    "compoundTags": [
+      "Confused + puzzled"
+    ],
+    "imageRef": "minion://stuart/dm1-screencap-4702",
+    "imageUrl": "/memes/mv-dm1-screencap-4702.webp",
+    "assetType": "movie-still",
+    "caption": "Reading the same three-word instruction four times and still guessing.",
+    "alternativeCaptions": [
+      "Wait... which button does what again?",
+      "Brain running on dial-up speed right now."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "confused",
+      "prop": "banana",
+      "backdrop": "disco_gold",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-065",
+    "character": "Stuart",
+    "movie": "Despicable Me (2010)",
+    "category": "Awkwardness",
+    "vaultTags": [
+      "Awkward"
+    ],
+    "specificExpression": "Nervous",
+    "secondaryExpression": "Scared",
+    "compoundTags": [
+      "Nervous + scared"
+    ],
+    "imageRef": "minion://stuart/dm1-screencap-4694",
+    "imageUrl": "/memes/mv-dm1-screencap-4694.webp",
+    "assetType": "movie-still",
+    "caption": "Waiting for the teacher to hand back the test you guessed on.",
+    "alternativeCaptions": [
+      "Sweating like a Minion holding a ticking stone.",
+      "Everything is fine... probably... maybe not!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "nervous",
+      "prop": "banana",
+      "backdrop": "sunburst_yellow",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-066",
+    "character": "Dave",
+    "movie": "Despicable Me (2010)",
+    "category": "Confusion",
+    "vaultTags": [
+      "Confused"
+    ],
+    "specificExpression": "Puzzled",
+    "secondaryExpression": "Confused",
+    "compoundTags": [
+      "Puzzled + confused"
+    ],
+    "imageRef": "minion://dave/dm1-screencap-6721",
+    "imageUrl": "/memes/mv-dm1-screencap-6721.webp",
+    "assetType": "movie-still",
+    "caption": "Trying to calculate who ate the last slice of pizza.",
+    "alternativeCaptions": [
+      "Something in this math does not add up.",
+      "Investigating the mystery with zero evidence."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "confused",
+      "prop": "banana",
+      "backdrop": "denim_blue",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-067",
+    "character": "Tim",
+    "movie": "Despicable Me (2010)",
+    "category": "Boredom & Tiredness",
+    "vaultTags": [
+      "Sleepy"
+    ],
+    "specificExpression": "Exhausted",
+    "secondaryExpression": "Sleepy",
+    "compoundTags": [
+      "Exhausted + sleepy"
+    ],
+    "imageRef": "minion://tim/dm1-screencap-6800",
+    "imageUrl": "/memes/mv-dm1-screencap-6800.webp",
+    "assetType": "movie-still",
+    "caption": "Shoveling snow/chores all afternoon and still seeing tomorrow's list.",
+    "alternativeCaptions": [
+      "Battery dead. Soul horizontal.",
+      "Someone carry me straight to the sofa."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "sleepy",
+      "prop": "banana",
+      "backdrop": "chaos_orange",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-068",
+    "character": "Phil",
+    "movie": "Despicable Me (2010)",
+    "category": "Boredom & Tiredness",
+    "vaultTags": [
+      "Sleepy"
+    ],
+    "specificExpression": "Sleepy",
+    "secondaryExpression": "Exhausted",
+    "compoundTags": [
+      "Sleepy + exhausted"
+    ],
+    "imageRef": "minion://phil/dm1-screencap-6899",
+    "imageUrl": "/memes/mv-dm1-screencap-6899.webp",
+    "assetType": "movie-still",
+    "caption": "When lunch hits hard and your eyelids weigh fifty pounds each.",
+    "alternativeCaptions": [
+      "Running on 2% battery life.",
+      "Just resting my goggles for five minutes..."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "sleepy",
+      "prop": "banana",
+      "backdrop": "comic_cream",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-069",
+    "character": "Stuart",
+    "movie": "Despicable Me (2010)",
+    "category": "Other",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Determined",
+    "secondaryExpression": "Concentrating",
+    "compoundTags": [
+      "Determined + concentrating"
+    ],
+    "imageRef": "minion://stuart/dm1-church-climb",
+    "imageUrl": "/memes/mv-dm1-church-climb.webp",
+    "assetType": "movie-still",
+    "caption": "Climbing the wall because nobody told you it was impossible.",
+    "alternativeCaptions": [
+      "Locked in. Zero turning back.",
+      "Watch this team pull off the impossible!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "determined",
+      "prop": "banana",
+      "backdrop": "banana_confetti",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-070",
+    "character": "Jerry",
+    "movie": "Despicable Me (2010)",
+    "category": "Awkwardness",
+    "vaultTags": [
+      "Awkward"
+    ],
+    "specificExpression": "Awkward",
+    "secondaryExpression": "Nervous",
+    "compoundTags": [
+      "Awkward + nervous"
+    ],
+    "imageRef": "minion://jerry/dm1-jerry-stuart",
+    "imageUrl": "/memes/mv-dm1-jerry-stuart.webp",
+    "assetType": "movie-still",
+    "caption": "Standing in the elevator after waving at someone who waved behind you.",
+    "alternativeCaptions": [
+      "Trying to blend into the nearest houseplant.",
+      "Please pretend we never made eye contact."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "awkward",
+      "prop": "banana",
+      "backdrop": "disco_gold",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-071",
+    "character": "Kevin",
+    "movie": "Despicable Me (2010)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Playful",
+    "secondaryExpression": "Happy",
+    "compoundTags": [
+      "Playful + happy"
+    ],
+    "imageRef": "minion://kevin/dm1-minions-toilet",
+    "imageUrl": "/memes/mv-dm1-minions-toilet.webp",
+    "assetType": "movie-still",
+    "caption": "Turning every boring chore into a toilet-paper circus.",
+    "alternativeCaptions": [
+      "Zero seriousness allowed on this shift.",
+      "Let's make a tiny mess and call it art!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "winking",
+      "prop": "banana",
+      "backdrop": "sunburst_yellow",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-072",
+    "character": "Stuart",
+    "movie": "Despicable Me (2010)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Extremely excited",
+    "secondaryExpression": "Surprised",
+    "compoundTags": [
+      "Extremely excited + surprised"
+    ],
+    "imageRef": "minion://stuart/dm1-minions-soccer",
+    "imageUrl": "/memes/mv-dm1-minions-soccer.webp",
+    "assetType": "movie-still",
+    "caption": "Seeing the dessert cart roll straight toward your table.",
+    "alternativeCaptions": [
+      "Volume at 100%, goggles vibrating.",
+      "Pure uncontainable gelato energy!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "joy",
+      "prop": "banana",
+      "backdrop": "denim_blue",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-073",
+    "character": "Dave",
+    "movie": "Despicable Me (2010)",
+    "category": "Boredom & Tiredness",
+    "vaultTags": [
+      "Sleepy"
+    ],
+    "specificExpression": "Neutral",
+    "secondaryExpression": "Bored",
+    "compoundTags": [
+      "Neutral + bored"
+    ],
+    "imageRef": "minion://dave/dm1-minions-first",
+    "imageUrl": "/memes/mv-dm1-minions-first.webp",
+    "assetType": "movie-still",
+    "caption": "Standing in line just minding my own yellow business.",
+    "alternativeCaptions": [
+      "Just observing the chaos quietly.",
+      "Neutral mode: waiting for instructions."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "bored",
+      "prop": "banana",
+      "backdrop": "chaos_orange",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-074",
+    "character": "Jerry",
+    "movie": "Despicable Me (2010)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Affectionate",
+    "secondaryExpression": "Happy",
+    "compoundTags": [
+      "Affectionate + happy"
+    ],
+    "imageRef": "minion://jerry/dm1-kevin-jerry",
+    "imageUrl": "/memes/mv-dm1-kevin-jerry.webp",
+    "assetType": "movie-still",
+    "caption": "Giving your favorite person (or piglet!) the biggest squeeze.",
+    "alternativeCaptions": [
+      "100% wholesome energy right here.",
+      "Pure Minion loyalty and hugs!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "affectionate",
+      "prop": "banana",
+      "backdrop": "comic_cream",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-075",
+    "character": "Jerry",
+    "movie": "Despicable Me (2010)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Mischievous",
+    "secondaryExpression": "Playful",
+    "compoundTags": [
+      "Mischievous + playful"
+    ],
+    "imageRef": "minion://jerry/dm1-stuart-jerry",
+    "imageUrl": "/memes/mv-dm1-stuart-jerry.webp",
+    "assetType": "movie-still",
+    "caption": "Tiptoeing into the kitchen at midnight with zero intention of sleeping.",
+    "alternativeCaptions": [
+      "Chaos mode set to silent.",
+      "Nobody saw us do that, right?"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "smirk",
+      "prop": "banana",
+      "backdrop": "banana_confetti",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-076",
+    "character": "Dave",
+    "movie": "Despicable Me (2010)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Smiling",
+    "secondaryExpression": "Happy",
+    "compoundTags": [
+      "Smiling + happy"
+    ],
+    "imageRef": "minion://dave/dm1-dave-stuart",
+    "imageUrl": "/memes/mv-dm1-dave-stuart.webp",
+    "assetType": "movie-still",
+    "caption": "Acting polite while secretly planning the next snack heist.",
+    "alternativeCaptions": [
+      "Warm smile, questionable intentions.",
+      "Just happy to be part of the chaos."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "grin",
+      "prop": "banana",
+      "backdrop": "disco_gold",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-077",
+    "character": "Dave",
+    "movie": "Despicable Me (2010)",
+    "category": "Awkwardness",
+    "vaultTags": [
+      "Awkward"
+    ],
+    "specificExpression": "Embarrassed",
+    "secondaryExpression": "Awkward",
+    "compoundTags": [
+      "Embarrassed + awkward"
+    ],
+    "imageRef": "minion://dave/dm1-margo-magic",
+    "imageUrl": "/memes/mv-dm1-margo-magic.webp",
+    "assetType": "movie-still",
+    "caption": "Hiding inside a flowerpot after hitting Reply All by mistake.",
+    "alternativeCaptions": [
+      "Do not perceive me for the next three business days.",
+      "Caught in 4K at the worst possible angle."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me (2010) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "awkward",
+      "prop": "banana",
+      "backdrop": "sunburst_yellow",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-078",
+    "character": "Phil",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Surprise",
+    "vaultTags": [
+      "Shocked"
+    ],
+    "specificExpression": "Surprised",
+    "secondaryExpression": "Extremely excited",
+    "compoundTags": [
+      "Surprised + extremely excited"
+    ],
+    "imageRef": "minion://phil/dm2-phil-still",
+    "imageUrl": "/memes/mv-dm2-phil-still.webp",
+    "assetType": "movie-still",
+    "caption": "Hearing your name called when you were busy daydreaming.",
+    "alternativeCaptions": [
+      "Plot twist arrived without knocking.",
+      "Wait — me?! Hold on!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "jawdrop",
+      "prop": "banana",
+      "backdrop": "denim_blue",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-079",
+    "character": "Kevin",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Extremely excited",
+    "secondaryExpression": "Surprised",
+    "compoundTags": [
+      "Extremely excited + surprised"
+    ],
+    "imageRef": "minion://kevin/dm2-gelato",
+    "imageUrl": "/memes/mv-dm2-gelato.webp",
+    "assetType": "movie-still",
+    "caption": "When the weekend trip actually leaves the group chat.",
+    "alternativeCaptions": [
+      "Jumping before the plan is even finished.",
+      "Full turbo banana hype!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "joy",
+      "prop": "banana",
+      "backdrop": "chaos_orange",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-080",
+    "character": "Phil",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Anger",
+    "vaultTags": [
+      "Angry"
+    ],
+    "specificExpression": "Disgusted",
+    "secondaryExpression": "Unimpressed",
+    "compoundTags": [
+      "Disgusted + unimpressed"
+    ],
+    "imageRef": "minion://phil/dm2-jelly-taste",
+    "imageUrl": "/memes/mv-dm2-jelly-taste.webp",
+    "assetType": "movie-still",
+    "caption": "Taking a bite expecting chocolate chip and getting oatmeal raisin.",
+    "alternativeCaptions": [
+      "Immediate regret on every pixel of my face.",
+      "Nope. Take it back right now."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "disgusted",
+      "prop": "banana",
+      "backdrop": "comic_cream",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-081",
+    "character": "Tim",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Other",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Relieved",
+    "secondaryExpression": "Happy",
+    "compoundTags": [
+      "Relieved + happy"
+    ],
+    "imageRef": "minion://tim/dm2-eating",
+    "imageUrl": "/memes/mv-dm2-eating.webp",
+    "assetType": "movie-still",
+    "caption": "Finding out the assignment deadline got pushed back a whole week.",
+    "alternativeCaptions": [
+      "Sweet wave of pure relief!",
+      "My shoulders finally dropped three inches."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "relieved",
+      "prop": "banana",
+      "backdrop": "banana_confetti",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-082",
+    "character": "Carl",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Other",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Concentrating",
+    "secondaryExpression": "Determined",
+    "compoundTags": [
+      "Concentrating + determined"
+    ],
+    "imageRef": "minion://carl/dm2-carl-pingpong",
+    "imageUrl": "/memes/mv-dm2-carl-pingpong.webp",
+    "assetType": "movie-still",
+    "caption": "Threading a needle on three cups of espresso.",
+    "alternativeCaptions": [
+      "Do not breathe, do not blink.",
+      "Maximum focus mode activated!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "determined",
+      "prop": "banana",
+      "backdrop": "disco_gold",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-083",
+    "character": "Carl",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Anger",
+    "vaultTags": [
+      "Angry"
+    ],
+    "specificExpression": "Frustrated",
+    "secondaryExpression": "Angry",
+    "compoundTags": [
+      "Frustrated + angry"
+    ],
+    "imageRef": "minion://carl/dm2-carl-gru-stuart",
+    "imageUrl": "/memes/mv-dm2-carl-gru-stuart.webp",
+    "assetType": "movie-still",
+    "caption": "When the group project won't cooperate and everyone blames each other.",
+    "alternativeCaptions": [
+      "Deep breaths... failing miserably.",
+      "Why is the simplest task taking three hours?!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "furious",
+      "prop": "banana",
+      "backdrop": "sunburst_yellow",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-084",
+    "character": "Carl",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Sadness",
+    "vaultTags": [
+      "Sad"
+    ],
+    "specificExpression": "Disappointed",
+    "secondaryExpression": "Unimpressed",
+    "compoundTags": [
+      "Disappointed + unimpressed"
+    ],
+    "imageRef": "minion://carl/dm2-loudspeaker",
+    "imageUrl": "/memes/mv-dm2-loudspeaker.webp",
+    "assetType": "movie-still",
+    "caption": "Opening the fridge expecting leftovers and finding empty Tupperware.",
+    "alternativeCaptions": [
+      "My expectations were low, yet somehow...",
+      "Not mad, just deeply let down by this snack situation."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "sad",
+      "prop": "banana",
+      "backdrop": "denim_blue",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-085",
+    "character": "Jorge",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Other",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Determined",
+    "secondaryExpression": "Concentrating",
+    "compoundTags": [
+      "Determined + concentrating"
+    ],
+    "imageRef": "minion://jorge/dm2-jorge-jelly",
+    "imageUrl": "/memes/mv-dm2-jorge-jelly.webp",
+    "assetType": "movie-still",
+    "caption": "Suited up and ready to finish everything on the to-do list.",
+    "alternativeCaptions": [
+      "Target spotted. Goggles tightened.",
+      "Nothing stands between us and the win!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "determined",
+      "prop": "banana",
+      "backdrop": "chaos_orange",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-086",
+    "character": "Kevin",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Laughing",
+    "secondaryExpression": "Playful",
+    "compoundTags": [
+      "Laughing + playful"
+    ],
+    "imageRef": "minion://kevin/dm2-minions-wide",
+    "imageUrl": "/memes/mv-dm2-minions-wide.webp",
+    "assetType": "movie-still",
+    "caption": "Trying not to lose it when your friend makes eye contact across the room.",
+    "alternativeCaptions": [
+      "Uncontrollable giggles unlocked.",
+      "Zero chill when the joke hits too hard."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "laughing",
+      "prop": "banana",
+      "backdrop": "comic_cream",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-087",
+    "character": "Phil",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Boredom & Tiredness",
+    "vaultTags": [
+      "Sleepy"
+    ],
+    "specificExpression": "Neutral",
+    "secondaryExpression": "Bored",
+    "compoundTags": [
+      "Neutral + bored"
+    ],
+    "imageRef": "minion://phil/dm2-gru-assembling",
+    "imageUrl": "/memes/mv-dm2-gru-assembling.webp",
+    "assetType": "movie-still",
+    "caption": "Present, accounted for, and completely chill.",
+    "alternativeCaptions": [
+      "Default factory settings enabled.",
+      "No strong feelings yet — ask again after lunch."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "bored",
+      "prop": "banana",
+      "backdrop": "banana_confetti",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-088",
+    "character": "Dave",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Laughing",
+    "secondaryExpression": "Playful",
+    "compoundTags": [
+      "Laughing + playful"
+    ],
+    "imageRef": "minion://dave/dm2-hahahaha",
+    "imageUrl": "/memes/mv-dm2-hahahaha.webp",
+    "assetType": "movie-still",
+    "caption": "Laughing at the tiny glitch that ruined nobody's day but everyone saw.",
+    "alternativeCaptions": [
+      "Movie theater laugh mode activated.",
+      "When the punchline catches you off guard."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "laughing",
+      "prop": "banana",
+      "backdrop": "disco_gold",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-089",
+    "character": "Dave",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Affectionate",
+    "secondaryExpression": "Happy",
+    "compoundTags": [
+      "Affectionate + happy"
+    ],
+    "imageRef": "minion://dave/dm2-dave-flirt",
+    "imageUrl": "/memes/mv-dm2-dave-flirt.webp",
+    "assetType": "movie-still",
+    "caption": "Flirting in Minionese like nobody else exists.",
+    "alternativeCaptions": [
+      "Heart eyes behind the goggles.",
+      "Sending maximum good vibes your way!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "affectionate",
+      "prop": "banana",
+      "backdrop": "sunburst_yellow",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-090",
+    "character": "Dave",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Surprise",
+    "vaultTags": [
+      "Shocked"
+    ],
+    "specificExpression": "Shocked",
+    "secondaryExpression": "Surprised",
+    "compoundTags": [
+      "Shocked + surprised"
+    ],
+    "imageRef": "minion://dave/dm2-dave-flying",
+    "imageUrl": "/memes/mv-dm2-dave-flying.webp",
+    "assetType": "movie-still",
+    "caption": "Seeing how much the \"quick grocery run\" actually cost at checkout.",
+    "alternativeCaptions": [
+      "Jaw on the floor, goggle strap slipping.",
+      "Wait — nobody warned me about THIS!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "shocked",
+      "prop": "banana",
+      "backdrop": "denim_blue",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-091",
+    "character": "Dave",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Sadness",
+    "vaultTags": [
+      "Sad"
+    ],
+    "specificExpression": "Crying",
+    "secondaryExpression": "Sad",
+    "compoundTags": [
+      "Crying + sad"
+    ],
+    "imageRef": "minion://dave/dm2-dave-wedding",
+    "imageUrl": "/memes/mv-dm2-dave-wedding.webp",
+    "assetType": "movie-still",
+    "caption": "Sobbing happy-and-sad tears at the end of a cartoon movie.",
+    "alternativeCaptions": [
+      "Goggles completely fogged up over here.",
+      "Why did that plot twist hurt so much?!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "tears",
+      "prop": "banana",
+      "backdrop": "chaos_orange",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-092",
+    "character": "Dave",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Anger",
+    "vaultTags": [
+      "Angry"
+    ],
+    "specificExpression": "Disgusted",
+    "secondaryExpression": "Unimpressed",
+    "compoundTags": [
+      "Disgusted + unimpressed"
+    ],
+    "imageRef": "minion://dave/dm2-puppy-scare",
+    "imageUrl": "/memes/mv-dm2-puppy-scare.webp",
+    "assetType": "movie-still",
+    "caption": "Trying the mysterious purple jelly before reading the label.",
+    "alternativeCaptions": [
+      "Taste test score: minus ten out of ten.",
+      "Why did anyone say this was banana-flavored?!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "disgusted",
+      "prop": "banana",
+      "backdrop": "comic_cream",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-093",
+    "character": "Kevin",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Anger",
+    "vaultTags": [
+      "Angry"
+    ],
+    "specificExpression": "Angry",
+    "secondaryExpression": "Frustrated",
+    "compoundTags": [
+      "Angry + frustrated"
+    ],
+    "imageRef": "minion://kevin/dm2-px47",
+    "imageUrl": "/memes/mv-dm2-px47.webp",
+    "assetType": "movie-still",
+    "caption": "When someone interrupts your nap for a \"tiny favor\".",
+    "alternativeCaptions": [
+      "Do NOT test the goggles today.",
+      "Officially entering grumpy Minion mode."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "angry",
+      "prop": "banana",
+      "backdrop": "banana_confetti",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-094",
+    "character": "Kevin",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Other",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Proud",
+    "secondaryExpression": "Smiling",
+    "compoundTags": [
+      "Proud + smiling"
+    ],
+    "imageRef": "minion://kevin/dm2-kevin-1920",
+    "imageUrl": "/memes/mv-dm2-kevin-1920.webp",
+    "assetType": "movie-still",
+    "caption": "Stepping back to admire a task you actually finished on time.",
+    "alternativeCaptions": [
+      "Yes, I did that. Look at the overalls.",
+      "Superhero stance unlocked!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "proud",
+      "prop": "banana",
+      "backdrop": "disco_gold",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-095",
+    "character": "Stuart",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Other",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Relieved",
+    "secondaryExpression": "Happy",
+    "compoundTags": [
+      "Relieved + happy"
+    ],
+    "imageRef": "minion://stuart/dm2-screencap-10103",
+    "imageUrl": "/memes/mv-dm2-screencap-10103.webp",
+    "assetType": "movie-still",
+    "caption": "When the chaos stops right before anyone notices.",
+    "alternativeCaptions": [
+      "Whew — survived another round!",
+      "Crisis averted, back to snacks."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "relieved",
+      "prop": "banana",
+      "backdrop": "sunburst_yellow",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-096",
+    "character": "Phil",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Boredom & Tiredness",
+    "vaultTags": [
+      "Sleepy"
+    ],
+    "specificExpression": "Bored",
+    "secondaryExpression": "Unimpressed",
+    "compoundTags": [
+      "Bored + unimpressed"
+    ],
+    "imageRef": "minion://phil/dm2-screencap-557",
+    "imageUrl": "/memes/mv-dm2-screencap-557.webp",
+    "assetType": "movie-still",
+    "caption": "Waiting at the airport gate when the flight gets delayed twice.",
+    "alternativeCaptions": [
+      "Power-saving screen saver mood.",
+      "Is anything interesting ever going to happen?"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "bored",
+      "prop": "banana",
+      "backdrop": "denim_blue",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-097",
+    "character": "Jerry",
+    "movie": "Despicable Me 2 (2013)",
+    "category": "Confusion",
+    "vaultTags": [
+      "Confused"
+    ],
+    "specificExpression": "Suspicious",
+    "secondaryExpression": "Sarcastic",
+    "compoundTags": [
+      "Suspicious + sarcastic"
+    ],
+    "imageRef": "minion://jerry/dm2-jellyguns",
+    "imageUrl": "/memes/mv-dm2-jellyguns.webp",
+    "assetType": "movie-still",
+    "caption": "Squinting at the friend who says \"don't worry, I handled it.\"",
+    "alternativeCaptions": [
+      "I know something shady is happening here.",
+      "Goggle radar locked on 100% skepticism."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 2 (2013) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "skeptical",
+      "prop": "banana",
+      "backdrop": "chaos_orange",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-098",
+    "character": "Bob",
+    "movie": "Minions (2015)",
+    "category": "Awkwardness",
+    "vaultTags": [
+      "Awkward"
+    ],
+    "specificExpression": "Embarrassed",
+    "secondaryExpression": "Awkward",
+    "compoundTags": [
+      "Embarrassed + awkward"
+    ],
+    "imageRef": "minion://bob/min-bob-plant",
+    "imageUrl": "/memes/mv-min-bob-plant.webp",
+    "assetType": "movie-still",
+    "caption": "When the outfit looked way cooler in your head than in public.",
+    "alternativeCaptions": [
+      "Blushing straight through yellow paint.",
+      "Nothing to see here, keep walking!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "awkward",
+      "prop": "banana",
+      "backdrop": "comic_cream",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-099",
+    "character": "Bob",
+    "movie": "Minions (2015)",
+    "category": "Sadness",
+    "vaultTags": [
+      "Sad"
+    ],
+    "specificExpression": "Crying",
+    "secondaryExpression": "Sad",
+    "compoundTags": [
+      "Crying + sad"
+    ],
+    "imageRef": "minion://bob/min-bob-scarlet",
+    "imageUrl": "/memes/mv-min-bob-scarlet.webp",
+    "assetType": "movie-still",
+    "caption": "When the whole crew leaves and forgets to take you with them.",
+    "alternativeCaptions": [
+      "Dramatic tears incoming at full speed.",
+      "Even the toughest Minion needs a tissue right now."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "tears",
+      "prop": "banana",
+      "backdrop": "banana_confetti",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-100",
+    "character": "Bob",
+    "movie": "Minions (2015)",
+    "category": "Anger",
+    "vaultTags": [
+      "Angry"
+    ],
+    "specificExpression": "Jealous",
+    "secondaryExpression": "Frustrated",
+    "compoundTags": [
+      "Jealous + frustrated"
+    ],
+    "imageRef": "minion://bob/min-bob-knocks",
+    "imageUrl": "/memes/mv-min-bob-knocks.webp",
+    "assetType": "movie-still",
+    "caption": "Watching your friend get the bigger slice of cake.",
+    "alternativeCaptions": [
+      "Holding back tears of pure snack envy.",
+      "Excuse me, why did THEY get extra toppings?!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "jealous",
+      "prop": "banana",
+      "backdrop": "disco_gold",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-101",
+    "character": "Bob",
+    "movie": "Minions (2015)",
+    "category": "Sadness",
+    "vaultTags": [
+      "Sad"
+    ],
+    "specificExpression": "Sad",
+    "secondaryExpression": "Disappointed",
+    "compoundTags": [
+      "Sad + disappointed"
+    ],
+    "imageRef": "minion://bob/min-bob-theater",
+    "imageUrl": "/memes/mv-min-bob-theater.webp",
+    "assetType": "movie-still",
+    "caption": "Realizing Monday starts again in less than twelve hours.",
+    "alternativeCaptions": [
+      "Tiny sigh, big dramatic mood.",
+      "Someone pass a comfort teddy bear immediately."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "sad",
+      "prop": "banana",
+      "backdrop": "sunburst_yellow",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-102",
+    "character": "Bob",
+    "movie": "Minions (2015)",
+    "category": "Boredom & Tiredness",
+    "vaultTags": [
+      "Sleepy"
+    ],
+    "specificExpression": "Exhausted",
+    "secondaryExpression": "Sleepy",
+    "compoundTags": [
+      "Exhausted + sleepy"
+    ],
+    "imageRef": "minion://bob/min-bob-coal",
+    "imageUrl": "/memes/mv-min-bob-coal.webp",
+    "assetType": "movie-still",
+    "caption": "Returning home after a five-stop errand run.",
+    "alternativeCaptions": [
+      "Too tired to even peel a banana.",
+      "Officially out of order until tomorrow."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "sleepy",
+      "prop": "banana",
+      "backdrop": "denim_blue",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-103",
+    "character": "Bob",
+    "movie": "Minions (2015)",
+    "category": "Awkwardness",
+    "vaultTags": [
+      "Awkward"
+    ],
+    "specificExpression": "Nervous",
+    "secondaryExpression": "Scared",
+    "compoundTags": [
+      "Nervous + scared"
+    ],
+    "imageRef": "minion://bob/min-bob-bee",
+    "imageUrl": "/memes/mv-min-bob-bee.webp",
+    "assetType": "movie-still",
+    "caption": "Hearing \"can we talk for a quick second?\" on a Friday afternoon.",
+    "alternativeCaptions": [
+      "Tiny panic mode quietly humming.",
+      "Please let this be good news!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "nervous",
+      "prop": "banana",
+      "backdrop": "chaos_orange",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-104",
+    "character": "Bob",
+    "movie": "Minions (2015)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Smiling",
+    "secondaryExpression": "Happy",
+    "compoundTags": [
+      "Smiling + happy"
+    ],
+    "imageRef": "minion://bob/min-bob-opening",
+    "imageUrl": "/memes/mv-min-bob-opening.webp",
+    "assetType": "movie-still",
+    "caption": "That little grin when your favorite song comes on unexpectedly.",
+    "alternativeCaptions": [
+      "Subtle win of the day.",
+      "Vibes are officially immaculate."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "grin",
+      "prop": "banana",
+      "backdrop": "comic_cream",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-105",
+    "character": "Kevin",
+    "movie": "Minions (2015)",
+    "category": "Boredom & Tiredness",
+    "vaultTags": [
+      "Sleepy"
+    ],
+    "specificExpression": "Unimpressed",
+    "secondaryExpression": "Bored",
+    "compoundTags": [
+      "Unimpressed + bored"
+    ],
+    "imageRef": "minion://kevin/min-kevin-6069",
+    "imageUrl": "/memes/mv-min-kevin-6069.webp",
+    "assetType": "movie-still",
+    "caption": "Watching someone flex a trick you mastered in middle school.",
+    "alternativeCaptions": [
+      "Zero applause earned today.",
+      "Okay... and?"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "bored",
+      "prop": "banana",
+      "backdrop": "banana_confetti",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-106",
+    "character": "Kevin",
+    "movie": "Minions (2015)",
+    "category": "Other",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Sarcastic",
+    "secondaryExpression": "Unimpressed",
+    "compoundTags": [
+      "Sarcastic + unimpressed"
+    ],
+    "imageRef": "minion://kevin/min-kevin-6070",
+    "imageUrl": "/memes/mv-min-kevin-6070.webp",
+    "assetType": "movie-still",
+    "caption": "\"Oh wow, what an original idea,\" said with maximum deadpan.",
+    "alternativeCaptions": [
+      "Clapping slowly for the bare minimum.",
+      "Ah yes, totally what we planned."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "smirk",
+      "prop": "banana",
+      "backdrop": "disco_gold",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-107",
+    "character": "Kevin",
+    "movie": "Minions (2015)",
+    "category": "Awkwardness",
+    "vaultTags": [
+      "Awkward"
+    ],
+    "specificExpression": "Awkward",
+    "secondaryExpression": "Nervous",
+    "compoundTags": [
+      "Awkward + nervous"
+    ],
+    "imageRef": "minion://kevin/min-kevin-6072",
+    "imageUrl": "/memes/mv-min-kevin-6072.webp",
+    "assetType": "movie-still",
+    "caption": "Meeting your boss's kids while holding the wrong prop.",
+    "alternativeCaptions": [
+      "Smiles awkwardly in Minionese.",
+      "Can I just slowly back out of this room?"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "awkward",
+      "prop": "banana",
+      "backdrop": "sunburst_yellow",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-108",
+    "character": "Kevin",
+    "movie": "Minions (2015)",
+    "category": "Confusion",
+    "vaultTags": [
+      "Confused"
+    ],
+    "specificExpression": "Puzzled",
+    "secondaryExpression": "Confused",
+    "compoundTags": [
+      "Puzzled + confused"
+    ],
+    "imageRef": "minion://kevin/min-kevin-1204",
+    "imageUrl": "/memes/mv-min-kevin-1204.webp",
+    "assetType": "movie-still",
+    "caption": "Staring at a flat-pack furniture diagram with three leftover screws.",
+    "alternativeCaptions": [
+      "Hmm... that piece wasn't here a minute ago.",
+      "Puzzle level: expert confusion."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "confused",
+      "prop": "banana",
+      "backdrop": "denim_blue",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-109",
+    "character": "Kevin",
+    "movie": "Minions (2015)",
+    "category": "Sadness",
+    "vaultTags": [
+      "Sad"
+    ],
+    "specificExpression": "Disappointed",
+    "secondaryExpression": "Unimpressed",
+    "compoundTags": [
+      "Disappointed + unimpressed"
+    ],
+    "imageRef": "minion://kevin/min-kevin-8245",
+    "imageUrl": "/memes/mv-min-kevin-8245.webp",
+    "assetType": "movie-still",
+    "caption": "When the boss announces a surprise plot twist before lunch.",
+    "alternativeCaptions": [
+      "Quietly rethinking every life choice.",
+      "Well, that plan fell apart fast."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "sad",
+      "prop": "banana",
+      "backdrop": "chaos_orange",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-110",
+    "character": "Kevin",
+    "movie": "Minions (2015)",
+    "category": "Boredom & Tiredness",
+    "vaultTags": [
+      "Sleepy"
+    ],
+    "specificExpression": "Sleepy",
+    "secondaryExpression": "Exhausted",
+    "compoundTags": [
+      "Sleepy + exhausted"
+    ],
+    "imageRef": "minion://kevin/min-kevin-7482",
+    "imageUrl": "/memes/mv-min-kevin-7482.webp",
+    "assetType": "movie-still",
+    "caption": "Three minutes into a cozy couch movie.",
+    "alternativeCaptions": [
+      "Zzz loading in progress.",
+      "Do not wake this Minion before noon."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "sleepy",
+      "prop": "banana",
+      "backdrop": "comic_cream",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-111",
+    "character": "Kevin",
+    "movie": "Minions (2015)",
+    "category": "Anger",
+    "vaultTags": [
+      "Angry"
+    ],
+    "specificExpression": "Frustrated",
+    "secondaryExpression": "Angry",
+    "compoundTags": [
+      "Frustrated + angry"
+    ],
+    "imageRef": "minion://kevin/min-kevin-6143",
+    "imageUrl": "/memes/mv-min-kevin-6143.webp",
+    "assetType": "movie-still",
+    "caption": "Confiscated loudspeaker, ruined karaoke, total chaos.",
+    "alternativeCaptions": [
+      "Hands up, patience officially expired.",
+      "Just give me five quiet minutes!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "furious",
+      "prop": "banana",
+      "backdrop": "banana_confetti",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-112",
+    "character": "Kevin",
+    "movie": "Minions (2015)",
+    "category": "Confusion",
+    "vaultTags": [
+      "Confused"
+    ],
+    "specificExpression": "Confused",
+    "secondaryExpression": "Puzzled",
+    "compoundTags": [
+      "Confused + puzzled"
+    ],
+    "imageRef": "minion://kevin/min-kevin-6144",
+    "imageUrl": "/memes/mv-min-kevin-6144.webp",
+    "assetType": "movie-still",
+    "caption": "Listening to someone explain a simple rule in twenty-five steps.",
+    "alternativeCaptions": [
+      "Head tilt engaged, still zero clue.",
+      "Wait... was that supposed to make sense?"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "confused",
+      "prop": "banana",
+      "backdrop": "disco_gold",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-113",
+    "character": "Stuart",
+    "movie": "Minions (2015)",
+    "category": "Awkwardness",
+    "vaultTags": [
+      "Awkward"
+    ],
+    "specificExpression": "Embarrassed",
+    "secondaryExpression": "Awkward",
+    "compoundTags": [
+      "Embarrassed + awkward"
+    ],
+    "imageRef": "minion://stuart/min-stuart-thong",
+    "imageUrl": "/memes/mv-min-stuart-thong.webp",
+    "assetType": "movie-still",
+    "caption": "Hiding inside a flowerpot after hitting Reply All by mistake.",
+    "alternativeCaptions": [
+      "Do not perceive me for the next three business days.",
+      "Caught in 4K at the worst possible angle."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "awkward",
+      "prop": "banana",
+      "backdrop": "sunburst_yellow",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-114",
+    "character": "Stuart",
+    "movie": "Minions (2015)",
+    "category": "Other",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Concentrating",
+    "secondaryExpression": "Determined",
+    "compoundTags": [
+      "Concentrating + determined"
+    ],
+    "imageRef": "minion://stuart/min-stuart-keyboard",
+    "imageUrl": "/memes/mv-min-stuart-keyboard.webp",
+    "assetType": "movie-still",
+    "caption": "Playing championship ping-pong like the fate of the world depends on it.",
+    "alternativeCaptions": [
+      "Laser focus engaged.",
+      "Silence please, genius at work!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "determined",
+      "prop": "banana",
+      "backdrop": "denim_blue",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-115",
+    "character": "Stuart",
+    "movie": "Minions (2015)",
+    "category": "Anger",
+    "vaultTags": [
+      "Angry"
+    ],
+    "specificExpression": "Jealous",
+    "secondaryExpression": "Frustrated",
+    "compoundTags": [
+      "Jealous + frustrated"
+    ],
+    "imageRef": "minion://stuart/min-napoleon-1",
+    "imageUrl": "/memes/mv-min-napoleon-1.webp",
+    "assetType": "movie-still",
+    "caption": "Seeing someone else win the crown you had your eye on.",
+    "alternativeCaptions": [
+      "Side-eyeing the scoreboard right now.",
+      "Okay, cool. Totally not jealous at all."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "jealous",
+      "prop": "banana",
+      "backdrop": "chaos_orange",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-116",
+    "character": "Kevin",
+    "movie": "Minions (2015)",
+    "category": "Other",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Curious",
+    "secondaryExpression": "Puzzled",
+    "compoundTags": [
+      "Curious + puzzled"
+    ],
+    "imageRef": "minion://kevin/min-ancient",
+    "imageUrl": "/memes/mv-min-ancient.webp",
+    "assetType": "movie-still",
+    "caption": "Hearing the start of good gossip from across the room.",
+    "alternativeCaptions": [
+      "Say that louder for the front row!",
+      "Investigating immediately."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "curious",
+      "prop": "banana",
+      "backdrop": "comic_cream",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-117",
+    "character": "Bob",
+    "movie": "Minions (2015)",
+    "category": "Sadness",
+    "vaultTags": [
+      "Sad"
+    ],
+    "specificExpression": "Sad",
+    "secondaryExpression": "Disappointed",
+    "compoundTags": [
+      "Sad + disappointed"
+    ],
+    "imageRef": "minion://bob/min-prison-2",
+    "imageUrl": "/memes/mv-min-prison-2.webp",
+    "assetType": "movie-still",
+    "caption": "When the ice cream drops two steps outside the shop.",
+    "alternativeCaptions": [
+      "Staring at an empty snack wrapper in silence.",
+      "Emotional damage level: no banana left."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "sad",
+      "prop": "banana",
+      "backdrop": "banana_confetti",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-118",
+    "character": "Stuart",
+    "movie": "Minions (2015)",
+    "category": "Awkwardness",
+    "vaultTags": [
+      "Awkward"
+    ],
+    "specificExpression": "Awkward",
+    "secondaryExpression": "Nervous",
+    "compoundTags": [
+      "Awkward + nervous"
+    ],
+    "imageRef": "minion://stuart/min-aunaturel",
+    "imageUrl": "/memes/mv-min-aunaturel.webp",
+    "assetType": "movie-still",
+    "caption": "Standing in the elevator after waving at someone who waved behind you.",
+    "alternativeCaptions": [
+      "Trying to blend into the nearest houseplant.",
+      "Please pretend we never made eye contact."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "awkward",
+      "prop": "banana",
+      "backdrop": "disco_gold",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-119",
+    "character": "Bob",
+    "movie": "Minions (2015)",
+    "category": "Other",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Relieved",
+    "secondaryExpression": "Happy",
+    "compoundTags": [
+      "Relieved + happy"
+    ],
+    "imageRef": "minion://bob/min-ending",
+    "imageUrl": "/memes/mv-min-ending.webp",
+    "assetType": "movie-still",
+    "caption": "Finding out the assignment deadline got pushed back a whole week.",
+    "alternativeCaptions": [
+      "Sweet wave of pure relief!",
+      "My shoulders finally dropped three inches."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions (2015) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "relieved",
+      "prop": "banana",
+      "backdrop": "sunburst_yellow",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-120",
+    "character": "Jorge",
+    "movie": "Despicable Me 3 (2017)",
+    "category": "Anger",
+    "vaultTags": [
+      "Angry"
+    ],
+    "specificExpression": "Angry",
+    "secondaryExpression": "Frustrated",
+    "compoundTags": [
+      "Angry + frustrated"
+    ],
+    "imageRef": "minion://jorge/dm3-angry-jorge",
+    "imageUrl": "/memes/mv-dm3-angry-jorge.webp",
+    "assetType": "movie-still",
+    "caption": "When the villain steals your snacks AND blames you.",
+    "alternativeCaptions": [
+      "Steaming quietly in two-inch overalls.",
+      "This means war (or at least a dramatic glare)."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 3 (2017) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "angry",
+      "prop": "banana",
+      "backdrop": "denim_blue",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-121",
+    "character": "Jorge",
+    "movie": "Despicable Me 3 (2017)",
+    "category": "Other",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Sarcastic",
+    "secondaryExpression": "Unimpressed",
+    "compoundTags": [
+      "Sarcastic + unimpressed"
+    ],
+    "imageRef": "minion://jorge/dm3-jorge-scene",
+    "imageUrl": "/memes/mv-dm3-jorge-scene.webp",
+    "assetType": "movie-still",
+    "caption": "Staring politely while mentally roasting the entire plan.",
+    "alternativeCaptions": [
+      "Peak eyebrow-raise energy.",
+      "Sure. Definitely going to work this time."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 3 (2017) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "smirk",
+      "prop": "banana",
+      "backdrop": "chaos_orange",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-122",
+    "character": "Jerry",
+    "movie": "Despicable Me 3 (2017)",
+    "category": "Sadness",
+    "vaultTags": [
+      "Sad"
+    ],
+    "specificExpression": "Crying",
+    "secondaryExpression": "Sad",
+    "compoundTags": [
+      "Crying + sad"
+    ],
+    "imageRef": "minion://jerry/dm3-dave-jerry-leave",
+    "imageUrl": "/memes/mv-dm3-dave-jerry-leave.webp",
+    "assetType": "movie-still",
+    "caption": "Sobbing happy-and-sad tears at the end of a cartoon movie.",
+    "alternativeCaptions": [
+      "Goggles completely fogged up over here.",
+      "Why did that plot twist hurt so much?!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 3 (2017) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "tears",
+      "prop": "banana",
+      "backdrop": "comic_cream",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-123",
+    "character": "Mel",
+    "movie": "Despicable Me 3 (2017)",
+    "category": "Sadness",
+    "vaultTags": [
+      "Sad"
+    ],
+    "specificExpression": "Disappointed",
+    "secondaryExpression": "Unimpressed",
+    "compoundTags": [
+      "Disappointed + unimpressed"
+    ],
+    "imageRef": "minion://mel/dm3-mel-memories",
+    "imageUrl": "/memes/mv-dm3-mel-memories.webp",
+    "assetType": "movie-still",
+    "caption": "Opening the fridge expecting leftovers and finding empty Tupperware.",
+    "alternativeCaptions": [
+      "My expectations were low, yet somehow...",
+      "Not mad, just deeply let down by this snack situation."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 3 (2017) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "sad",
+      "prop": "banana",
+      "backdrop": "banana_confetti",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-124",
+    "character": "Mel",
+    "movie": "Despicable Me 3 (2017)",
+    "category": "Sadness",
+    "vaultTags": [
+      "Sad"
+    ],
+    "specificExpression": "Sad",
+    "secondaryExpression": "Disappointed",
+    "compoundTags": [
+      "Sad + disappointed"
+    ],
+    "imageRef": "minion://mel/dm3-mel-flashback",
+    "imageUrl": "/memes/mv-dm3-mel-flashback.webp",
+    "assetType": "movie-still",
+    "caption": "Realizing Monday starts again in less than twelve hours.",
+    "alternativeCaptions": [
+      "Tiny sigh, big dramatic mood.",
+      "Someone pass a comfort teddy bear immediately."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 3 (2017) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "sad",
+      "prop": "banana",
+      "backdrop": "disco_gold",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-125",
+    "character": "Mel",
+    "movie": "Despicable Me 3 (2017)",
+    "category": "Other",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Proud",
+    "secondaryExpression": "Smiling",
+    "compoundTags": [
+      "Proud + smiling"
+    ],
+    "imageRef": "minion://mel/dm3-mel-idol",
+    "imageUrl": "/memes/mv-dm3-mel-idol.webp",
+    "assetType": "movie-still",
+    "caption": "Standing tall like you definitely helped (you mostly supervised).",
+    "alternativeCaptions": [
+      "Mission accomplished, give me a trophy!",
+      "Medal-worthy confidence right here."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 3 (2017) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "proud",
+      "prop": "banana",
+      "backdrop": "sunburst_yellow",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-126",
+    "character": "Mel",
+    "movie": "Despicable Me 3 (2017)",
+    "category": "Anger",
+    "vaultTags": [
+      "Angry"
+    ],
+    "specificExpression": "Angry",
+    "secondaryExpression": "Frustrated",
+    "compoundTags": [
+      "Angry + frustrated"
+    ],
+    "imageRef": "minion://mel/dm3-mel-prison",
+    "imageUrl": "/memes/mv-dm3-mel-prison.webp",
+    "assetType": "movie-still",
+    "caption": "When someone interrupts your nap for a \"tiny favor\".",
+    "alternativeCaptions": [
+      "Do NOT test the goggles today.",
+      "Officially entering grumpy Minion mode."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 3 (2017) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "angry",
+      "prop": "banana",
+      "backdrop": "denim_blue",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-127",
+    "character": "Mel",
+    "movie": "Despicable Me 3 (2017)",
+    "category": "Anger",
+    "vaultTags": [
+      "Angry"
+    ],
+    "specificExpression": "Frustrated",
+    "secondaryExpression": "Angry",
+    "compoundTags": [
+      "Frustrated + angry"
+    ],
+    "imageRef": "minion://mel/dm3-rebellion",
+    "imageUrl": "/memes/mv-dm3-rebellion.webp",
+    "assetType": "movie-still",
+    "caption": "When the group project won't cooperate and everyone blames each other.",
+    "alternativeCaptions": [
+      "Deep breaths... failing miserably.",
+      "Why is the simplest task taking three hours?!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 3 (2017) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "furious",
+      "prop": "banana",
+      "backdrop": "chaos_orange",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-128",
+    "character": "Mel",
+    "movie": "Despicable Me 3 (2017)",
+    "category": "Surprise",
+    "vaultTags": [
+      "Shocked"
+    ],
+    "specificExpression": "Shocked",
+    "secondaryExpression": "Surprised",
+    "compoundTags": [
+      "Shocked + surprised"
+    ],
+    "imageRef": "minion://mel/dm3-electric-shock",
+    "imageUrl": "/memes/mv-dm3-electric-shock.webp",
+    "assetType": "movie-still",
+    "caption": "When you get zapped awake before your first coffee.",
+    "alternativeCaptions": [
+      "Instant full-system reboot face.",
+      "Wait, what just happened?!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 3 (2017) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "shocked",
+      "prop": "banana",
+      "backdrop": "comic_cream",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-129",
+    "character": "Phil",
+    "movie": "Despicable Me 3 (2017)",
+    "category": "Boredom & Tiredness",
+    "vaultTags": [
+      "Sleepy"
+    ],
+    "specificExpression": "Sleepy",
+    "secondaryExpression": "Exhausted",
+    "compoundTags": [
+      "Sleepy + exhausted"
+    ],
+    "imageRef": "minion://phil/dm3-shaka-minions",
+    "imageUrl": "/memes/mv-dm3-shaka-minions.webp",
+    "assetType": "movie-still",
+    "caption": "When lunch hits hard and your eyelids weigh fifty pounds each.",
+    "alternativeCaptions": [
+      "Running on 2% battery life.",
+      "Just resting my goggles for five minutes..."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 3 (2017) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "sleepy",
+      "prop": "banana",
+      "backdrop": "banana_confetti",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-130",
+    "character": "Tim",
+    "movie": "Despicable Me 3 (2017)",
+    "category": "Boredom & Tiredness",
+    "vaultTags": [
+      "Sleepy"
+    ],
+    "specificExpression": "Bored",
+    "secondaryExpression": "Unimpressed",
+    "compoundTags": [
+      "Bored + unimpressed"
+    ],
+    "imageRef": "minion://tim/dm3-shaka-beach",
+    "imageUrl": "/memes/mv-dm3-shaka-beach.webp",
+    "assetType": "movie-still",
+    "caption": "Minute forty of a two-minute tutorial.",
+    "alternativeCaptions": [
+      "Staring into space until further notice.",
+      "Wake me up when there are bananas."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 3 (2017) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "bored",
+      "prop": "banana",
+      "backdrop": "disco_gold",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-131",
+    "character": "Jerry",
+    "movie": "Despicable Me 3 (2017)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Affectionate",
+    "secondaryExpression": "Happy",
+    "compoundTags": [
+      "Affectionate + happy"
+    ],
+    "imageRef": "minion://jerry/dm3-jerry-piglet",
+    "imageUrl": "/memes/mv-dm3-jerry-piglet.webp",
+    "assetType": "movie-still",
+    "caption": "Giving your favorite person (or piglet!) the biggest squeeze.",
+    "alternativeCaptions": [
+      "100% wholesome energy right here.",
+      "Pure Minion loyalty and hugs!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 3 (2017) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "affectionate",
+      "prop": "banana",
+      "backdrop": "sunburst_yellow",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-132",
+    "character": "Dave",
+    "movie": "Despicable Me 3 (2017)",
+    "category": "Anger",
+    "vaultTags": [
+      "Angry"
+    ],
+    "specificExpression": "Jealous",
+    "secondaryExpression": "Frustrated",
+    "compoundTags": [
+      "Jealous + frustrated"
+    ],
+    "imageRef": "minion://dave/dm3-bra-drops",
+    "imageUrl": "/memes/mv-dm3-bra-drops.webp",
+    "assetType": "movie-still",
+    "caption": "Watching your friend get the bigger slice of cake.",
+    "alternativeCaptions": [
+      "Holding back tears of pure snack envy.",
+      "Excuse me, why did THEY get extra toppings?!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 3 (2017) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "jealous",
+      "prop": "banana",
+      "backdrop": "denim_blue",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-133",
+    "character": "Carl",
+    "movie": "Despicable Me 3 (2017)",
+    "category": "Boredom & Tiredness",
+    "vaultTags": [
+      "Sleepy"
+    ],
+    "specificExpression": "Unimpressed",
+    "secondaryExpression": "Bored",
+    "compoundTags": [
+      "Unimpressed + bored"
+    ],
+    "imageRef": "minion://carl/dm3-chris-2",
+    "imageUrl": "/memes/mv-dm3-chris-2.webp",
+    "assetType": "movie-still",
+    "caption": "Reading \"urgent\" emails that could have waited until next Tuesday.",
+    "alternativeCaptions": [
+      "Flat stare activated.",
+      "Try again when it actually matters."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 3 (2017) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "bored",
+      "prop": "banana",
+      "backdrop": "chaos_orange",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-134",
+    "character": "Carl",
+    "movie": "Despicable Me 3 (2017)",
+    "category": "Boredom & Tiredness",
+    "vaultTags": [
+      "Sleepy"
+    ],
+    "specificExpression": "Exhausted",
+    "secondaryExpression": "Sleepy",
+    "compoundTags": [
+      "Exhausted + sleepy"
+    ],
+    "imageRef": "minion://carl/dm3-chris-3",
+    "imageUrl": "/memes/mv-dm3-chris-3.webp",
+    "assetType": "movie-still",
+    "caption": "Shoveling snow/chores all afternoon and still seeing tomorrow's list.",
+    "alternativeCaptions": [
+      "Battery dead. Soul horizontal.",
+      "Someone carry me straight to the sofa."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 3 (2017) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "sleepy",
+      "prop": "banana",
+      "backdrop": "comic_cream",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-135",
+    "character": "Mel",
+    "movie": "Despicable Me 3 (2017)",
+    "category": "Confusion",
+    "vaultTags": [
+      "Confused"
+    ],
+    "specificExpression": "Suspicious",
+    "secondaryExpression": "Sarcastic",
+    "compoundTags": [
+      "Suspicious + sarcastic"
+    ],
+    "imageRef": "minion://mel/dm3-mel-tattoo",
+    "imageUrl": "/memes/mv-dm3-mel-tattoo.webp",
+    "assetType": "movie-still",
+    "caption": "When the room goes quiet a little too suddenly.",
+    "alternativeCaptions": [
+      "Wait a second... who touched my stuff?",
+      "Side-eye sharp enough to cut glass."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 3 (2017) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "skeptical",
+      "prop": "banana",
+      "backdrop": "banana_confetti",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-136",
+    "character": "Stuart",
+    "movie": "Minions: The Rise of Gru (2022)",
+    "category": "Other",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Concentrating",
+    "secondaryExpression": "Determined",
+    "compoundTags": [
+      "Concentrating + determined"
+    ],
+    "imageRef": "minion://stuart/rog-stuart-martial",
+    "imageUrl": "/memes/mv-rog-stuart-martial.webp",
+    "assetType": "movie-still",
+    "caption": "Threading a needle on three cups of espresso.",
+    "alternativeCaptions": [
+      "Do not breathe, do not blink.",
+      "Maximum focus mode activated!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions: The Rise of Gru (2022) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "determined",
+      "prop": "banana",
+      "backdrop": "disco_gold",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-137",
+    "character": "Stuart",
+    "movie": "Minions: The Rise of Gru (2022)",
+    "category": "Other",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Sarcastic",
+    "secondaryExpression": "Unimpressed",
+    "compoundTags": [
+      "Sarcastic + unimpressed"
+    ],
+    "imageRef": "minion://stuart/rog-stuart-beast",
+    "imageUrl": "/memes/mv-rog-stuart-beast.webp",
+    "assetType": "movie-still",
+    "caption": "\"Oh wow, what an original idea,\" said with maximum deadpan.",
+    "alternativeCaptions": [
+      "Clapping slowly for the bare minimum.",
+      "Ah yes, totally what we planned."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions: The Rise of Gru (2022) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "smirk",
+      "prop": "banana",
+      "backdrop": "sunburst_yellow",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-138",
+    "character": "Bob",
+    "movie": "Minions: The Rise of Gru (2022)",
+    "category": "Anger",
+    "vaultTags": [
+      "Angry"
+    ],
+    "specificExpression": "Angry",
+    "secondaryExpression": "Frustrated",
+    "compoundTags": [
+      "Angry + frustrated"
+    ],
+    "imageRef": "minion://bob/rog-bob-beast",
+    "imageUrl": "/memes/mv-rog-bob-beast.webp",
+    "assetType": "movie-still",
+    "caption": "When the villain steals your snacks AND blames you.",
+    "alternativeCaptions": [
+      "Steaming quietly in two-inch overalls.",
+      "This means war (or at least a dramatic glare)."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions: The Rise of Gru (2022) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "angry",
+      "prop": "banana",
+      "backdrop": "denim_blue",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-139",
+    "character": "Otto",
+    "movie": "Minions: The Rise of Gru (2022)",
+    "category": "Awkwardness",
+    "vaultTags": [
+      "Awkward"
+    ],
+    "specificExpression": "Nervous",
+    "secondaryExpression": "Scared",
+    "compoundTags": [
+      "Nervous + scared"
+    ],
+    "imageRef": "minion://otto/rog-otto-stone",
+    "imageUrl": "/memes/mv-rog-otto-stone.webp",
+    "assetType": "movie-still",
+    "caption": "Waiting for the teacher to hand back the test you guessed on.",
+    "alternativeCaptions": [
+      "Sweating like a Minion holding a ticking stone.",
+      "Everything is fine... probably... maybe not!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions: The Rise of Gru (2022) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "nervous",
+      "prop": "banana",
+      "backdrop": "chaos_orange",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-140",
+    "character": "Otto",
+    "movie": "Minions: The Rise of Gru (2022)",
+    "category": "Anger",
+    "vaultTags": [
+      "Angry"
+    ],
+    "specificExpression": "Disgusted",
+    "secondaryExpression": "Unimpressed",
+    "compoundTags": [
+      "Disgusted + unimpressed"
+    ],
+    "imageRef": "minion://otto/rog-otto-waffle",
+    "imageUrl": "/memes/mv-rog-otto-waffle.webp",
+    "assetType": "movie-still",
+    "caption": "Taking a bite expecting chocolate chip and getting oatmeal raisin.",
+    "alternativeCaptions": [
+      "Immediate regret on every pixel of my face.",
+      "Nope. Take it back right now."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions: The Rise of Gru (2022) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "disgusted",
+      "prop": "banana",
+      "backdrop": "comic_cream",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-141",
+    "character": "Otto",
+    "movie": "Minions: The Rise of Gru (2022)",
+    "category": "Surprise",
+    "vaultTags": [
+      "Shocked"
+    ],
+    "specificExpression": "Surprised",
+    "secondaryExpression": "Extremely excited",
+    "compoundTags": [
+      "Surprised + extremely excited"
+    ],
+    "imageRef": "minion://otto/rog-otto-1393",
+    "imageUrl": "/memes/mv-rog-otto-1393.webp",
+    "assetType": "movie-still",
+    "caption": "Popping out right when everyone thought the coast was clear.",
+    "alternativeCaptions": [
+      "Surprise entrance, zero rehearsal.",
+      "Did NOT see that coming today!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions: The Rise of Gru (2022) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "jawdrop",
+      "prop": "banana",
+      "backdrop": "banana_confetti",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-142",
+    "character": "Otto",
+    "movie": "Minions: The Rise of Gru (2022)",
+    "category": "Confusion",
+    "vaultTags": [
+      "Confused"
+    ],
+    "specificExpression": "Puzzled",
+    "secondaryExpression": "Confused",
+    "compoundTags": [
+      "Puzzled + confused"
+    ],
+    "imageRef": "minion://otto/rog-otto-1395",
+    "imageUrl": "/memes/mv-rog-otto-1395.webp",
+    "assetType": "movie-still",
+    "caption": "Trying to calculate who ate the last slice of pizza.",
+    "alternativeCaptions": [
+      "Something in this math does not add up.",
+      "Investigating the mystery with zero evidence."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions: The Rise of Gru (2022) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "confused",
+      "prop": "banana",
+      "backdrop": "disco_gold",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-143",
+    "character": "Otto",
+    "movie": "Minions: The Rise of Gru (2022)",
+    "category": "Sadness",
+    "vaultTags": [
+      "Sad"
+    ],
+    "specificExpression": "Disappointed",
+    "secondaryExpression": "Unimpressed",
+    "compoundTags": [
+      "Disappointed + unimpressed"
+    ],
+    "imageRef": "minion://otto/rog-otto-2127",
+    "imageUrl": "/memes/mv-rog-otto-2127.webp",
+    "assetType": "movie-still",
+    "caption": "When the boss announces a surprise plot twist before lunch.",
+    "alternativeCaptions": [
+      "Quietly rethinking every life choice.",
+      "Well, that plan fell apart fast."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions: The Rise of Gru (2022) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "sad",
+      "prop": "banana",
+      "backdrop": "sunburst_yellow",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-144",
+    "character": "Otto",
+    "movie": "Minions: The Rise of Gru (2022)",
+    "category": "Boredom & Tiredness",
+    "vaultTags": [
+      "Sleepy"
+    ],
+    "specificExpression": "Bored",
+    "secondaryExpression": "Unimpressed",
+    "compoundTags": [
+      "Bored + unimpressed"
+    ],
+    "imageRef": "minion://otto/rog-otto-5370",
+    "imageUrl": "/memes/mv-rog-otto-5370.webp",
+    "assetType": "movie-still",
+    "caption": "Waiting at the airport gate when the flight gets delayed twice.",
+    "alternativeCaptions": [
+      "Power-saving screen saver mood.",
+      "Is anything interesting ever going to happen?"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions: The Rise of Gru (2022) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "bored",
+      "prop": "banana",
+      "backdrop": "denim_blue",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-145",
+    "character": "Carl",
+    "movie": "Minions: The Rise of Gru (2022)",
+    "category": "Awkwardness",
+    "vaultTags": [
+      "Awkward"
+    ],
+    "specificExpression": "Nervous",
+    "secondaryExpression": "Scared",
+    "compoundTags": [
+      "Nervous + scared"
+    ],
+    "imageRef": "minion://carl/rog-carl-trog",
+    "imageUrl": "/memes/mv-rog-carl-trog.webp",
+    "assetType": "movie-still",
+    "caption": "Hearing \"can we talk for a quick second?\" on a Friday afternoon.",
+    "alternativeCaptions": [
+      "Tiny panic mode quietly humming.",
+      "Please let this be good news!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions: The Rise of Gru (2022) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "nervous",
+      "prop": "banana",
+      "backdrop": "chaos_orange",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-146",
+    "character": "Kevin",
+    "movie": "Minions: The Rise of Gru (2022)",
+    "category": "Other",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Determined",
+    "secondaryExpression": "Concentrating",
+    "compoundTags": [
+      "Determined + concentrating"
+    ],
+    "imageRef": "minion://kevin/rog-wild-knuckles",
+    "imageUrl": "/memes/mv-rog-wild-knuckles.webp",
+    "assetType": "movie-still",
+    "caption": "Climbing the wall because nobody told you it was impossible.",
+    "alternativeCaptions": [
+      "Locked in. Zero turning back.",
+      "Watch this team pull off the impossible!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Minions: The Rise of Gru (2022) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "determined",
+      "prop": "banana",
+      "backdrop": "comic_cream",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-147",
+    "character": "Kevin",
+    "movie": "Despicable Me 4 (2024)",
+    "category": "Boredom & Tiredness",
+    "vaultTags": [
+      "Sleepy"
+    ],
+    "specificExpression": "Sleepy",
+    "secondaryExpression": "Exhausted",
+    "compoundTags": [
+      "Sleepy + exhausted"
+    ],
+    "imageRef": "minion://kevin/dm4-kevin-stuart",
+    "imageUrl": "/memes/mv-dm4-kevin-stuart.webp",
+    "assetType": "movie-still",
+    "caption": "Three minutes into a cozy couch movie.",
+    "alternativeCaptions": [
+      "Zzz loading in progress.",
+      "Do not wake this Minion before noon."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 4 (2024) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "sleepy",
+      "prop": "banana",
+      "backdrop": "banana_confetti",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-148",
+    "character": "Tim",
+    "movie": "Despicable Me 4 (2024)",
+    "category": "Other",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Proud",
+    "secondaryExpression": "Smiling",
+    "compoundTags": [
+      "Proud + smiling"
+    ],
+    "imageRef": "minion://tim/dm4-mega-minions",
+    "imageUrl": "/memes/mv-dm4-mega-minions.webp",
+    "assetType": "movie-still",
+    "caption": "Stepping back to admire a task you actually finished on time.",
+    "alternativeCaptions": [
+      "Yes, I did that. Look at the overalls.",
+      "Superhero stance unlocked!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 4 (2024) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "proud",
+      "prop": "banana",
+      "backdrop": "disco_gold",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-149",
+    "character": "Dave",
+    "movie": "Despicable Me 4 (2024)",
+    "category": "Boredom & Tiredness",
+    "vaultTags": [
+      "Sleepy"
+    ],
+    "specificExpression": "Exhausted",
+    "secondaryExpression": "Sleepy",
+    "compoundTags": [
+      "Exhausted + sleepy"
+    ],
+    "imageRef": "minion://dave/dm4-mega-dave-1",
+    "imageUrl": "/memes/mv-dm4-mega-dave-1.webp",
+    "assetType": "movie-still",
+    "caption": "Returning home after a five-stop errand run.",
+    "alternativeCaptions": [
+      "Too tired to even peel a banana.",
+      "Officially out of order until tomorrow."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 4 (2024) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "sleepy",
+      "prop": "banana",
+      "backdrop": "sunburst_yellow",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-150",
+    "character": "Dave",
+    "movie": "Despicable Me 4 (2024)",
+    "category": "Other",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Concentrating",
+    "secondaryExpression": "Determined",
+    "compoundTags": [
+      "Concentrating + determined"
+    ],
+    "imageRef": "minion://dave/dm4-mega-dave-2",
+    "imageUrl": "/memes/mv-dm4-mega-dave-2.webp",
+    "assetType": "movie-still",
+    "caption": "Playing championship ping-pong like the fate of the world depends on it.",
+    "alternativeCaptions": [
+      "Laser focus engaged.",
+      "Silence please, genius at work!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 4 (2024) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "determined",
+      "prop": "banana",
+      "backdrop": "denim_blue",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-151",
+    "character": "Dave",
+    "movie": "Despicable Me 4 (2024)",
+    "category": "Surprise",
+    "vaultTags": [
+      "Shocked"
+    ],
+    "specificExpression": "Scared",
+    "secondaryExpression": "Shocked",
+    "compoundTags": [
+      "Scared + shocked"
+    ],
+    "imageRef": "minion://dave/dm4-mega-dave-bee",
+    "imageUrl": "/memes/mv-dm4-mega-dave-bee.webp",
+    "assetType": "movie-still",
+    "caption": "When a bee lands directly on your nose and you cannot move.",
+    "alternativeCaptions": [
+      "Frozen in panic, zero heroic thoughts.",
+      "Nope nope nope — run away!"
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 4 (2024) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "scared",
+      "prop": "banana",
+      "backdrop": "chaos_orange",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-152",
+    "character": "Jerry",
+    "movie": "Despicable Me 4 (2024)",
+    "category": "Anger",
+    "vaultTags": [
+      "Angry"
+    ],
+    "specificExpression": "Jealous",
+    "secondaryExpression": "Frustrated",
+    "compoundTags": [
+      "Jealous + frustrated"
+    ],
+    "imageRef": "minion://jerry/dm4-mega-jerry-dave",
+    "imageUrl": "/memes/mv-dm4-mega-jerry-dave.webp",
+    "assetType": "movie-still",
+    "caption": "Seeing someone else win the crown you had your eye on.",
+    "alternativeCaptions": [
+      "Side-eyeing the scoreboard right now.",
+      "Okay, cool. Totally not jealous at all."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 4 (2024) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "jealous",
+      "prop": "banana",
+      "backdrop": "comic_cream",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-153",
+    "character": "Phil",
+    "movie": "Despicable Me 4 (2024)",
+    "category": "Happiness",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Laughing",
+    "secondaryExpression": "Playful",
+    "compoundTags": [
+      "Laughing + playful"
+    ],
+    "imageRef": "minion://phil/dm4-minions-laugh",
+    "imageUrl": "/memes/mv-dm4-minions-laugh.webp",
+    "assetType": "movie-still",
+    "caption": "Trying not to lose it when your friend makes eye contact across the room.",
+    "alternativeCaptions": [
+      "Uncontrollable giggles unlocked.",
+      "Zero chill when the joke hits too hard."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 4 (2024) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "laughing",
+      "prop": "banana",
+      "backdrop": "banana_confetti",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-154",
+    "character": "Tim",
+    "movie": "Despicable Me 4 (2024)",
+    "category": "Other",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Curious",
+    "secondaryExpression": "Puzzled",
+    "compoundTags": [
+      "Curious + puzzled"
+    ],
+    "imageRef": "minion://tim/dm4-minions-scene",
+    "imageUrl": "/memes/mv-dm4-minions-scene.webp",
+    "assetType": "movie-still",
+    "caption": "Peeking through the blinds the second a delivery truck parks outside.",
+    "alternativeCaptions": [
+      "Wait — what is inside THAT box?",
+      "Detective goggles fully engaged."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 4 (2024) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "curious",
+      "prop": "banana",
+      "backdrop": "disco_gold",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-155",
+    "character": "Mel",
+    "movie": "Despicable Me 4 (2024)",
+    "category": "Boredom & Tiredness",
+    "vaultTags": [
+      "Sleepy"
+    ],
+    "specificExpression": "Neutral",
+    "secondaryExpression": "Bored",
+    "compoundTags": [
+      "Neutral + bored"
+    ],
+    "imageRef": "minion://mel/dm4-mel-sky",
+    "imageUrl": "/memes/mv-dm4-mel-sky.webp",
+    "assetType": "movie-still",
+    "caption": "Standing in line just minding my own yellow business.",
+    "alternativeCaptions": [
+      "Just observing the chaos quietly.",
+      "Neutral mode: waiting for instructions."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 4 (2024) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "bored",
+      "prop": "banana",
+      "backdrop": "sunburst_yellow",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  },
+  {
+    "id": "mm-156",
+    "character": "Dave",
+    "movie": "Despicable Me 4 (2024)",
+    "category": "Other",
+    "vaultTags": [
+      "Happy"
+    ],
+    "specificExpression": "Relieved",
+    "secondaryExpression": "Happy",
+    "compoundTags": [
+      "Relieved + happy"
+    ],
+    "imageRef": "minion://dave/dm4-dave-lucy",
+    "imageUrl": "/memes/mv-dm4-dave-lucy.webp",
+    "assetType": "movie-still",
+    "caption": "When the chaos stops right before anyone notices.",
+    "alternativeCaptions": [
+      "Whew — survived another round!",
+      "Crisis averted, back to snacks."
+    ],
+    "sourceAttribution": "Illumination / Universal Pictures — Despicable Me 4 (2024) Official Movie Still",
+    "usagePermission": "Official promotional film still curated for personal non-commercial Minion Mirror meme showcase",
+    "visual": {
+      "mood": "relieved",
+      "prop": "banana",
+      "backdrop": "denim_blue",
+      "speechBubble": "BANANA!",
+      "goggleTint": "clear"
+    }
+  }
+]
