@@ -57,6 +57,28 @@ export default function App() {
         <MemeVault />
       </main>
 
+      <section
+        aria-label="A Little Note"
+        className="bg-[#FFFDF3]/75 border-t-2 border-[#171717]/10 py-6 sm:py-7 px-4 sm:px-6 lg:px-8"
+      >
+        <div className="max-w-3xl mx-auto text-center space-y-2">
+          <h3 className="font-display font-semibold text-xs sm:text-sm tracking-wide text-[#171717]/80">
+            A Little Note 💛
+          </h3>
+          <div className="space-y-1.5 text-[11px] sm:text-xs leading-relaxed text-[#171717]/65">
+            <p>
+              Minion Mirror is an unofficial, fan-made project created purely for fun and entertainment.
+            </p>
+            <p>
+              All Minions characters, names, images, GIFs, and related intellectual property belong to their respective owners, including Illumination and Universal Pictures. This project is independently created and is not affiliated with, endorsed by, or sponsored by them.
+            </p>
+            <p className="font-medium text-[#171717]/75">
+              All rights belong to their respective owners.
+            </p>
+          </div>
+        </div>
+      </section>
+
       <footer className="bg-[#171717] text-[#FFFDF3] border-t-4 border-[#171717] py-7 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
         <div
           aria-hidden="true"
